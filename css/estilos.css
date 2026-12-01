@@ -4646,7 +4646,7 @@ html{scroll-behavior:smooth;}
 }
 
 
-/* Efecto Pestañina: bajar ligeramente el encuadre para dejar ver la ceja */
+/* Efecto Pestañina: ajuste sutil del encuadre para mostrar parte de la ceja */
 .foto-pestanas-1 {
-    background-position: center 20% !important;
+    background-position: center 10% !important;
 }
