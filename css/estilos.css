@@ -4644,3 +4644,9 @@ html{scroll-behavior:smooth;}
     .aviso-agendar-contenido strong { font-size: 18px; }
     .aviso-agendar-contenido > span:last-child { font-size: 10px; }
 }
+
+
+/* Efecto Pestañina: bajar ligeramente el encuadre para dejar ver la ceja */
+.foto-pestanas-1 {
+    background-position: center 20% !important;
+}
