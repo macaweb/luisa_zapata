@@ -4656,8 +4656,8 @@ html{scroll-behavior:smooth;}
 /* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
 .foto-pestanas-5 {
     /* Acercamiento moderado para mostrar el ojo completo y dar protagonismo a las pestañas */
-    background-position: center 38% !important;
-    background-size: 122% auto !important;
+    background-position: center 36% !important;
+    background-size: 130% auto !important;
 }
 
 /* Corrección definitiva: mantener encabezado y navegación visibles al desplazarse */
