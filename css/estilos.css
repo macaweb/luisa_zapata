@@ -4242,3 +4242,18 @@ body.seleccion-abierta {
         line-height: 1.75;
     }
 }
+
+
+/* PRECIOS: cifra con tipografía limpia y moderna, sin serifas */
+.precio-servicio strong {
+    font-family: 'Jost', Arial, Helvetica, sans-serif;
+    font-size: clamp(20px, 1.85vw, 24px);
+    font-weight: 600;
+    letter-spacing: .15px;
+    color: #342a24;
+}
+@media (max-width: 600px) {
+    .precio-servicio strong {
+        font-size: 21px;
+    }
+}
