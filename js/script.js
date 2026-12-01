@@ -38,30 +38,32 @@
   window.setTimeout(()=>b.classList.remove("animar-toque"),650);
  });
 
+ const feedbackAnadido=new Map();
  function render(){
   boton.querySelector(".carrito-contador").textContent=carrito.length;
   const resumen=boton.querySelector(".seleccion-resumen");
   if(resumen){const nombres=carrito.map(x=>x.nombre);resumen.textContent=nombres.length?`${nombres.length} ${nombres.length===1?"servicio seleccionado":"servicios seleccionados"} · ${cop(carrito.reduce((s,x)=>s+(x.precio||0),0))}`:"Mi selección";}
   boton.hidden=carrito.length===0||!panel.hidden;
   panel.querySelectorAll(".agenda-continuar").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-cantidad").textContent=carrito.length;});
+  panel.querySelectorAll(".agenda-seleccion-resumen").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-resumen-texto").textContent=`${carrito.length} ${carrito.length===1?"servicio seleccionado":"servicios seleccionados"} · ${cop(carrito.reduce((s,x)=>s+(x.precio||0),0))}`;});
   panel.querySelector(".carrito-total strong").textContent=cop(carrito.reduce((s,x)=>s+(x.precio||0),0));
   if(!carrito.length){contenido.innerHTML='<p class="carrito-vacio">Aún no has añadido servicios. Explora los tratamientos y elige los que te interesen.</p>';return;}
   const lista=document.createElement("div");lista.className="carrito-lista";
   carrito.forEach((item,i)=>{const fila=document.createElement("div");fila.className="carrito-linea";const datos=document.createElement("div");const nombre=document.createElement("strong");nombre.textContent=item.nombre;const precio=document.createElement("small");precio.textContent=item.precio===null?"Valor por consultar":cop(item.precio);datos.append(nombre,precio);const quitar=document.createElement("button");quitar.type="button";quitar.className="carrito-quitar";quitar.innerHTML='<span class="icono-eliminar" aria-hidden="true">×</span><span>Eliminar</span>';quitar.addEventListener("click",()=>{carrito.splice(i,1);guardarSeleccion();actualizar();render();});fila.append(datos,quitar);lista.append(fila);});contenido.replaceChildren(lista);
  }
- function actualizar(){document.querySelectorAll(".boton-anadir-servicio").forEach(b=>{const on=carrito.some(x=>x.id===b.dataset.itemId);b.innerHTML=on?'<span class="marca-anadido" aria-hidden="true">✓</span><span>Añadido</span>':'<span>Añadir</span><span class="simbolo-anadir" aria-hidden="true">＋</span>';b.classList.toggle("anadido",on);b.setAttribute("aria-pressed",String(on));const card=b.closest(".tarjeta-servicio,.curso-contenido");if(card)card.classList.toggle("servicio-seleccionado",on);});}
- function crearBoton(destino,nombre,precio,id){const b=document.createElement("button");b.type="button";b.className="boton-anadir-servicio";b.dataset.itemId=id;b.textContent="Añadir";b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{const i=carrito.findIndex(x=>x.id===id);if(i>=0)carrito.splice(i,1);else carrito.push({id,nombre,precio});guardarSeleccion();actualizar();render();mostrarAviso(i>=0?"Se quitó de tu selección":"¡Añadido a tu selección!");});destino.append(b);}
+ function actualizar(){document.querySelectorAll(".boton-anadir-servicio").forEach(b=>{const on=carrito.some(x=>x.id===b.dataset.itemId);const feedback=on&&feedbackAnadido.has(b.dataset.itemId)&&Date.now()<feedbackAnadido.get(b.dataset.itemId);b.innerHTML=feedback?'<span class="marca-anadido" aria-hidden="true">✓</span><span>Añadido</span>':'<span>Añadir</span><span class="simbolo-anadir" aria-hidden="true">＋</span>';b.classList.toggle("anadido",on);b.setAttribute("aria-pressed",String(on));const card=b.closest(".tarjeta-servicio,.curso-contenido");if(card)card.classList.toggle("servicio-seleccionado",on);});}
+ function crearBoton(destino,nombre,precio,id){const b=document.createElement("button");b.type="button";b.className="boton-anadir-servicio";b.dataset.itemId=id;b.textContent="Añadir";b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>{const i=carrito.findIndex(x=>x.id===id);if(i>=0){carrito.splice(i,1);feedbackAnadido.delete(id);}else{carrito.push({id,nombre,precio});const vence=Date.now()+1800;feedbackAnadido.set(id,vence);window.setTimeout(()=>{if(feedbackAnadido.get(id)===vence){feedbackAnadido.delete(id);actualizar();}},1800);}guardarSeleccion();actualizar();render();mostrarAviso(i>=0?"Se quitó de tu selección":"¡Añadido a tu selección!");});destino.append(b);}
  document.querySelectorAll("#pestanas .tarjeta-servicio,#facial .tarjeta-servicio,#labios .tarjeta-servicio").forEach((card,i)=>{const nombre=card.querySelector("h3")?.textContent.trim(),strong=card.querySelector(".precio-servicio strong"),destino=card.querySelector(".precio-servicio");if(nombre&&strong&&destino){const digits=strong.textContent.replace(/[^0-9]/g,"");crearBoton(destino,nombre,digits?Number(digits):null,"servicio-"+i);}});
  const curso=document.querySelector("#cursos .curso-datos");if(curso)crearBoton(curso,"Formación profesional personalizada en extensiones de pestañas",1400000,"curso-extensiones-profesional");
  // Navegación interna de la agenda: categorías, servicios y confirmación.
  const ventanaAgenda=panel.querySelector(".carrito-ventana");
  const vistaCategorias=document.createElement("section");
  vistaCategorias.className="agenda-vista agenda-categorias";
- vistaCategorias.innerHTML='<div class="agenda-intro"><p class="agenda-etiqueta">LUISA ZAPATA · BEAUTY STUDIO</p><h3>Agenda tu cita</h3><p>Selecciona la categoría que deseas consultar.</p></div><div class="agenda-categorias-grid"></div><button type="button" class="agenda-continuar" hidden>Ver mi selección <span class="agenda-cantidad">0</span></button>';
+ vistaCategorias.innerHTML='<div class="agenda-intro"><p class="agenda-etiqueta">LUISA ZAPATA · BEAUTY STUDIO</p><h3>Agenda tu cita</h3><p>Selecciona la categoría que deseas consultar.</p></div><div class="agenda-categorias-grid"></div><button type="button" class="agenda-continuar" hidden>Ver mi selección <span class="agenda-cantidad">0</span></button><button type="button" class="agenda-seleccion-resumen" hidden><span class="agenda-resumen-texto"></span><span aria-hidden="true">Ver selección →</span></button>';
  const vistaDetalle=document.createElement("section");
  vistaDetalle.className="agenda-vista agenda-detalle";
  vistaDetalle.hidden=true;
- vistaDetalle.innerHTML='<button type="button" class="agenda-volver">← Todas las categorías</button><div class="agenda-detalle-cabecera"><p class="agenda-etiqueta"></p><h3></h3><p></p></div><div class="agenda-detalle-lista"></div><button type="button" class="agenda-continuar" hidden>Ver mi selección <span class="agenda-cantidad">0</span></button>';
+ vistaDetalle.innerHTML='<button type="button" class="agenda-volver">← Todas las categorías</button><div class="agenda-detalle-cabecera"><p class="agenda-etiqueta"></p><h3></h3><p></p></div><div class="agenda-detalle-lista"></div><button type="button" class="agenda-continuar" hidden>Ver mi selección <span class="agenda-cantidad">0</span></button><button type="button" class="agenda-seleccion-resumen" hidden><span class="agenda-resumen-texto"></span><span aria-hidden="true">Ver selección →</span></button>';
  const confirmacion=document.createElement("section");
  confirmacion.className="agenda-confirmacion";
  const volverCategorias=document.createElement("button");
@@ -136,6 +138,8 @@
   render();ventanaAgenda.scrollTop=0;
  }
  vistaDetalle.querySelector(".agenda-volver").addEventListener("click",mostrarCategorias);
+ vistaCategorias.querySelector(".agenda-seleccion-resumen").addEventListener("click",mostrarConfirmacion);
+ vistaDetalle.querySelector(".agenda-seleccion-resumen").addEventListener("click",mostrarConfirmacion);
  volverCategorias.addEventListener("click",mostrarCategorias);
  vistaCategorias.querySelector(".agenda-continuar").addEventListener("click",mostrarConfirmacion);
  vistaDetalle.querySelector(".agenda-continuar").addEventListener("click",mostrarConfirmacion);
