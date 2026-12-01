@@ -4673,3 +4673,9 @@ html{scroll-behavior:smooth;}
         align-self: stretch !important;
     }
 }
+
+/* Volumen: acercar la mirada y reducir el fondo visible */
+.foto-pestanas-3 {
+    background-size: 125% auto !important;
+    background-position: 62% center !important;
+}
