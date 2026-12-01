@@ -4448,3 +4448,82 @@ body.seleccion-abierta {
   .boton-anadir-servicio,.agenda-detalle-lista .boton-anadir-servicio { width:100%;min-height:44px; }
   .seleccion-flotante.enlace-ver-seleccion { width:calc(100% - 28px);min-height:52px; }
 }
+
+
+/* Ajustes de selección: recuperar la posición inferior izquierda original */
+.seleccion-flotante.enlace-ver-seleccion {
+  left: 18px !important;
+  right: auto !important;
+  bottom: max(18px, env(safe-area-inset-bottom)) !important;
+  width: auto !important;
+  max-width: min(520px, calc(100vw - 36px)) !important;
+  min-height: 48px;
+  padding: 10px 15px;
+  border-radius: 28px;
+  transform: none !important;
+  justify-content: flex-start;
+  text-align: left;
+}
+.seleccion-flotante.enlace-ver-seleccion:hover {
+  transform: translateY(-2px) !important;
+}
+.seleccion-flotante .seleccion-resumen {
+  flex: 0 1 auto !important;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .seleccion-flotante.enlace-ver-seleccion {
+    left: 12px !important;
+    right: auto !important;
+    bottom: max(14px, env(safe-area-inset-bottom)) !important;
+    width: auto !important;
+    max-width: calc(100vw - 24px) !important;
+    min-height: 46px;
+    padding: 9px 13px;
+  }
+}
+
+/* Resumen visible mientras se eligen servicios dentro de Agendar cita */
+.agenda-seleccion-resumen {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  border: 1px solid #806957;
+  border-radius: 10px;
+  background: #806957;
+  color: #fff;
+  box-shadow: 0 -5px 18px rgba(55,40,29,.10);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.agenda-seleccion-resumen[hidden] { display: none !important; }
+.agenda-seleccion-resumen .agenda-resumen-texto {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.agenda-seleccion-resumen > span:last-child {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  color: #f2e9e1;
+}
+@media (max-width: 600px) {
+  .agenda-seleccion-resumen {
+    position: sticky;
+    bottom: calc(-1 * (24px + env(safe-area-inset-bottom)));
+    margin: 20px -20px calc(-24px - env(safe-area-inset-bottom));
+    width: calc(100% + 40px);
+    padding: 16px 20px calc(16px + env(safe-area-inset-bottom));
+    border-radius: 0;
+  }
+}
