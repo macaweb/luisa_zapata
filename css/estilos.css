@@ -4648,7 +4648,8 @@ html{scroll-behavior:smooth;}
 
 /* Efecto Pestañina: conservar la proporción original y centrar el encuadre en el ojo */
 .foto-pestanas-1 {
-    background-size: cover !important;
+    /* Zoom suave para reducir el fondo y dar protagonismo al ojo */
+    background-size: 115% auto !important;
     background-position: 50% 48% !important;
 }
 
