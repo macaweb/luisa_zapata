@@ -4653,7 +4653,9 @@ html{scroll-behavior:smooth;}
 
 /* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
 .foto-pestanas-5 {
-    background-position: center 30% !important;
+    /* Recorte más cerrado: priorizar pestañas y cejas, dejando la nariz fuera del foco */
+    background-position: center 24% !important;
+    background-size: 175% auto !important;
 }
 
 /* Corrección definitiva: mantener encabezado y navegación visibles al desplazarse */
