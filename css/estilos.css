@@ -4681,3 +4681,237 @@ html{scroll-behavior:smooth;}
     background-size: 153% auto !important;
     background-position: 44% 52% !important;
 }
+
+
+
+/* REDISEÑO EDITORIAL DE PORTADA Y TRANSICIÓN A SERVICIOS · 2026 */
+.portada {
+    position: relative !important;
+    isolation: isolate;
+    min-height: 0 !important;
+    padding: clamp(30px, 4.5vw, 64px) clamp(22px, 6.5vw, 96px) !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.05fr) minmax(340px, .95fr) !important;
+    align-items: center;
+    gap: clamp(28px, 5.5vw, 82px) !important;
+    background: #f8f6f3 !important;
+    overflow: hidden;
+}
+.portada::before { display: none !important; }
+.portada .imagen-portada {
+    position: relative !important;
+    inset: auto !important;
+    z-index: 0;
+    width: 100% !important;
+    height: min(680px, calc(100vh - 118px)) !important;
+    max-height: 680px !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #f1ece6;
+    border-radius: 2px;
+}
+.portada .imagen-portada img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+}
+.portada .contenido-portada {
+    position: relative !important;
+    inset: auto !important;
+    z-index: 1;
+    width: 100% !important;
+    max-width: 590px !important;
+    margin: 0 !important;
+    padding: 28px 0 !important;
+    text-align: left !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+.portada .contenido-portada .subtitulo {
+    margin: 0 0 22px;
+    color: #927b68;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.7px;
+}
+.portada h1 {
+    max-width: 620px;
+    margin: 0 0 22px !important;
+    color: #342a24;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(43px, 5vw, 70px) !important;
+    font-weight: 400;
+    line-height: 1.08 !important;
+    letter-spacing: -1.1px;
+    text-wrap: balance;
+}
+.portada .descripcion {
+    max-width: 430px !important;
+    margin: 0 !important;
+    color: #71665f;
+    font-size: 14px !important;
+    line-height: 1.85 !important;
+}
+.portada .acciones-portada {
+    width: 100%;
+    margin-top: 34px !important;
+}
+.portada .aviso-agendar-portada {
+    width: min(100%, 460px) !important;
+    padding: 18px 20px !important;
+    border: 1px solid #e5d9cf !important;
+    border-radius: 3px !important;
+    background: linear-gradient(115deg, #fbf8f4, #f2ebe4) !important;
+    box-shadow: 0 10px 28px rgba(74,57,43,.055) !important;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.portada .aviso-agendar-portada:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgba(74,57,43,.09) !important;
+}
+.portada .aviso-agendar-etiqueta {
+    font-size: 9px !important;
+    letter-spacing: 2px !important;
+}
+.portada .aviso-agendar-contenido strong {
+    font-family: Georgia, 'Times New Roman', serif !important;
+    font-size: 22px !important;
+    font-weight: 400 !important;
+}
+.portada .aviso-agendar-contenido > span:last-child {
+    max-width: 330px;
+    font-size: 12px !important;
+    line-height: 1.65 !important;
+}
+
+/* La entrada a servicios funciona como una pausa editorial, no como otra tarjeta */
+.seccion-servicios .intro-explora {
+    position: relative;
+    width: min(100% - 48px, 1160px);
+    max-width: none;
+    margin: 16px auto 54px;
+    padding: clamp(42px, 6vw, 76px) 24px clamp(38px, 5vw, 62px);
+    text-align: center;
+    scroll-margin-top: 105px;
+    background: linear-gradient(135deg, #f8f5f1 0%, #f1e9e1 100%);
+    border-top: 1px solid #e8ddd3;
+    border-bottom: 1px solid #e8ddd3;
+    overflow: hidden;
+}
+.seccion-servicios .intro-explora::before,
+.seccion-servicios .intro-explora::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 54px;
+    height: 1px;
+    background: #a58b76;
+    transform: translateX(-50%);
+}
+.seccion-servicios .intro-explora::before { top: 22px; }
+.seccion-servicios .intro-explora::after { bottom: 22px; }
+.seccion-servicios .intro-explora .subtitulo {
+    margin: 0 0 14px;
+    color: #927b68;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+.seccion-servicios .intro-explora h2 {
+    margin: 0;
+    color: #342a24;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(32px, 4.2vw, 52px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -.8px;
+    text-wrap: balance;
+}
+.seccion-servicios .encabezado-seccion {
+    margin-top: 0;
+}
+
+/* Adaptación móvil: fotografía protagonista, texto ligero y sin desbordamientos */
+@media (max-width: 700px) {
+    .portada {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0 !important;
+        padding: 0 0 22px !important;
+    }
+    .portada .imagen-portada {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 540px !important;
+        aspect-ratio: 4 / 5;
+        border-radius: 0 !important;
+    }
+    .portada .imagen-portada img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+    }
+    .portada .contenido-portada {
+        width: min(100% - 40px, 560px) !important;
+        max-width: 560px !important;
+        margin: 0 auto !important;
+        padding: 30px 0 22px !important;
+        text-align: left !important;
+        border: 0 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+    .portada .contenido-portada .subtitulo {
+        margin-bottom: 15px;
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+    .portada h1 {
+        margin: 0 0 15px !important;
+        font-size: clamp(37px, 10vw, 49px) !important;
+        line-height: 1.08 !important;
+        letter-spacing: -.7px;
+    }
+    .portada .descripcion {
+        max-width: 460px !important;
+        font-size: 13px !important;
+        line-height: 1.75 !important;
+    }
+    .portada .acciones-portada {
+        margin-top: 23px !important;
+    }
+    .portada .aviso-agendar-portada {
+        width: 100% !important;
+        padding: 14px 15px !important;
+        gap: 12px;
+    }
+    .portada .aviso-agendar-contenido strong { font-size: 20px !important; }
+    .portada .aviso-agendar-contenido > span:last-child { font-size: 11px !important; }
+    .seccion-servicios .intro-explora {
+        width: calc(100% - 28px);
+        margin: 12px auto 38px;
+        padding: 43px 16px 40px;
+    }
+    .seccion-servicios .intro-explora::before { top: 17px; }
+    .seccion-servicios .intro-explora::after { bottom: 17px; }
+    .seccion-servicios .intro-explora .subtitulo {
+        font-size: 8px;
+        letter-spacing: 1.8px;
+        line-height: 1.6;
+    }
+    .seccion-servicios .intro-explora h2 {
+        font-size: clamp(29px, 8vw, 38px);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .portada .aviso-agendar-portada { transition: none !important; }
+}
+
