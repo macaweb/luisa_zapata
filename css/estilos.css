@@ -4678,7 +4678,7 @@ html{scroll-behavior:smooth;}
 
 /* Volumen: acercamiento más cerrado, centrado en el ojo */
 .foto-pestanas-3 {
-    background-size: 160% auto !important;
-    /* Subir un poquito más el encuadre para mostrar completo el ojo */
+    /* Alejar apenas el encuadre, manteniendo el ojo como protagonista */
+    background-size: 155% auto !important;
     background-position: 46% 50% !important;
 }
