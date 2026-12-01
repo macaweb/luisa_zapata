@@ -4648,7 +4648,12 @@ html{scroll-behavior:smooth;}
 
 /* Efecto Pestañina: ajuste sutil del encuadre para mostrar parte de la ceja */
 .foto-pestanas-1 {
-    background-position: center 32% !important;
+    background-position: center 34% !important;
+}
+
+/* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
+.foto-pestanas-5 {
+    background-position: center 30% !important;
 }
 
 /* Corrección definitiva: mantener encabezado y navegación visibles al desplazarse */
