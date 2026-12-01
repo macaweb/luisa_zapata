@@ -4650,7 +4650,7 @@ html{scroll-behavior:smooth;}
 .foto-pestanas-1 {
     /* Desplazar un 3% adicional la imagen hacia la izquierda, sin cambiar el zoom */
     background-size: 115% auto !important;
-    background-position: 63% 48% !important;
+    background-position: 65% 48% !important;
 }
 
 /* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
