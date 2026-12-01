@@ -4565,3 +4565,82 @@ html{scroll-behavior:smooth;}
     z-index: 1000;
     margin-bottom: 0;
 }
+
+
+/* AVISO DE AGENDA EN PORTADA: reemplaza el botón por una invitación elegante */
+.portada .acciones-portada {
+    width: 100%;
+    margin-top: 28px;
+}
+.aviso-agendar-portada {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: min(100%, 440px);
+    padding: 16px 19px;
+    border: 1px solid #e3d6ca;
+    border-radius: 15px;
+    background: linear-gradient(115deg, #fbf7f2 0%, #f1e8df 100%);
+    box-shadow: 0 9px 25px rgba(74, 57, 43, .07);
+}
+.aviso-agendar-icono {
+    display: grid;
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    place-items: center;
+    border: 1px solid #d9c8b8;
+    border-radius: 50%;
+    background: rgba(255,255,255,.68);
+}
+.aviso-agendar-icono svg {
+    width: 21px;
+    height: 21px;
+    stroke: #806957;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.aviso-agendar-contenido {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 3px;
+}
+.aviso-agendar-etiqueta {
+    color: #927b68;
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+.aviso-agendar-contenido strong {
+    color: #342a24;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+.aviso-agendar-contenido > span:last-child {
+    color: #75695f;
+    font-size: 11px;
+    line-height: 1.55;
+}
+@media (max-width: 700px) {
+    .portada .acciones-portada {
+        align-items: flex-start;
+        margin-top: 22px;
+    }
+    .aviso-agendar-portada {
+        width: min(100%, 390px);
+        gap: 12px;
+        padding: 14px 15px;
+        border-radius: 13px;
+    }
+    .aviso-agendar-icono {
+        flex-basis: 39px;
+        width: 39px;
+        height: 39px;
+    }
+    .aviso-agendar-contenido strong { font-size: 18px; }
+    .aviso-agendar-contenido > span:last-child { font-size: 10px; }
+}
