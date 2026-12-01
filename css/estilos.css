@@ -4646,11 +4646,10 @@ html{scroll-behavior:smooth;}
 }
 
 
-/* Efecto Pestañina: ajuste sutil del encuadre para mostrar parte de la ceja */
+/* Efecto Pestañina: conservar la proporción original y centrar el encuadre en el ojo */
 .foto-pestanas-1 {
-    /* Encuadre suave anterior: priorizar el ojo sin deformar ni recortar demasiado */
-    background-size: 112% 112% !important;
-    background-position: 58% 34% !important;
+    background-size: cover !important;
+    background-position: 50% 48% !important;
 }
 
 /* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
