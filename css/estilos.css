@@ -4557,17 +4557,11 @@ html{scroll-behavior:smooth;}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 
 
-/* Navegación persistente durante todo el recorrido de la página */
+ 
+/* La navegación permanece visible al desplazarse, sin superponerse a la portada */
 .encabezado {
-    position: sticky !important;
-    top: 0 !important;
-    z-index: 1000 !important;
-    margin-bottom: -92px;
-}
-@media (max-width: 600px) {
-    .encabezado {
-        position: sticky !important;
-        top: 0 !important;
-        margin-bottom: -82px;
-    }
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin-bottom: 0;
 }
