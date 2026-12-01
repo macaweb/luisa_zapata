@@ -4648,9 +4648,9 @@ html{scroll-behavior:smooth;}
 
 /* Efecto Pestañina: conservar la proporción original y centrar el encuadre en el ojo */
 .foto-pestanas-1 {
-    /* Mantener el zoom y desplazar un poco más la imagen hacia la izquierda */
+    /* Desplazar un 3% adicional la imagen hacia la izquierda, sin cambiar el zoom */
     background-size: 115% auto !important;
-    background-position: 58% 48% !important;
+    background-position: 61% 48% !important;
 }
 
 /* Lifting: priorizar la mirada y las cejas, evitando centrar la nariz */
