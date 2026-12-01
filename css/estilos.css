@@ -4143,3 +4143,102 @@ body.seleccion-abierta {
         padding: 38px 42px;
     }
 }
+
+/* REFINAMIENTO VISUAL GENERAL: precios integrados y jerarquía más clara */
+.precio-servicio {
+    width: 100%;
+    margin-top: auto;
+    padding: 13px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    border: 1px solid #e8ddd2;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #f7f2ed 0%, #f1e9e1 100%);
+}
+.precio-servicio span {
+    color: #76685d;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: .15px;
+}
+.precio-servicio strong {
+    flex: 0 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #342a24;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(19px, 1.8vw, 23px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -.35px;
+    white-space: nowrap;
+}
+
+/* Más aire y una lectura editorial consistente en las tarjetas */
+.tarjeta-servicio {
+    border-color: #e9e1d9;
+    box-shadow: 0 8px 26px rgba(52,42,34,.045);
+}
+.contenido-servicio {
+    gap: 2px;
+}
+.numero-servicio {
+    color: #927d6c;
+    letter-spacing: 1.25px;
+}
+.tarjeta-servicio h3 {
+    letter-spacing: -.35px;
+    text-wrap: balance;
+}
+.frase-servicio {
+    color: #74685f;
+}
+.descripcion-servicio {
+    color: #625a54;
+    line-height: 1.8;
+}
+.lista-beneficios li,
+.incluye li {
+    line-height: 1.75;
+}
+.encabezado-seccion {
+    margin-bottom: 42px;
+}
+.encabezado-seccion h2 {
+    letter-spacing: -.7px;
+}
+.frase-seccion {
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #756b63;
+    line-height: 1.75;
+}
+
+/* Mismo lenguaje visual para precios en móvil, con buen tamaño de lectura */
+@media (max-width: 600px) {
+    .precio-servicio {
+        margin-top: 20px;
+        padding: 13px 15px;
+        gap: 10px;
+        border-radius: 11px;
+    }
+    .precio-servicio span {
+        font-size: 12px;
+    }
+    .precio-servicio strong {
+        font-size: 20px;
+    }
+    .encabezado-seccion {
+        margin-bottom: 30px;
+    }
+    .descripcion-servicio {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+}
