@@ -42,10 +42,10 @@
  function render(){
   boton.querySelector(".carrito-contador").textContent=carrito.length;
   const resumen=boton.querySelector(".seleccion-resumen");
-  if(resumen){const nombres=carrito.map(x=>x.nombre);resumen.textContent=nombres.length?`${nombres.length} ${nombres.length===1?"servicio seleccionado":"servicios seleccionados"} · ${cop(carrito.reduce((s,x)=>s+(x.precio||0),0))}`:"Mi selección";}
+  if(resumen){resumen.textContent="Mi selección";}
   boton.hidden=carrito.length===0||!panel.hidden;
   panel.querySelectorAll(".agenda-continuar").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-cantidad").textContent=carrito.length;});
-  panel.querySelectorAll(".agenda-seleccion-resumen").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-resumen-texto").textContent=`${carrito.length} ${carrito.length===1?"servicio seleccionado":"servicios seleccionados"} · ${cop(carrito.reduce((s,x)=>s+(x.precio||0),0))}`;});
+  panel.querySelectorAll(".agenda-seleccion-resumen").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-resumen-texto").textContent=`Mi selección · ${carrito.length} ${carrito.length===1?"servicio":"servicios"}`;});
   panel.querySelector(".carrito-total strong").textContent=cop(carrito.reduce((s,x)=>s+(x.precio||0),0));
   if(!carrito.length){contenido.innerHTML='<p class="carrito-vacio">Aún no has añadido servicios. Explora los tratamientos y elige los que te interesen.</p>';return;}
   const lista=document.createElement("div");lista.className="carrito-lista";
