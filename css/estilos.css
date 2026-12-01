@@ -4676,9 +4676,8 @@ html{scroll-behavior:smooth;}
     }
 }
 
-/* Volumen: acercamiento ligeramente más abierto, manteniendo el ojo como protagonista */
+/* Volumen: subir un poco el encuadre, conservando el mismo zoom */
 .foto-pestanas-3 {
-    /* Reducir un 2% el zoom y conservar la posición del encuadre */
     background-size: 153% auto !important;
-    background-position: 46% 50% !important;
+    background-position: 46% 52% !important;
 }
