@@ -4555,3 +4555,19 @@ body.seleccion-abierta {
 }
 html{scroll-behavior:smooth;}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+
+
+/* Navegación persistente durante todo el recorrido de la página */
+.encabezado {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    margin-bottom: -92px;
+}
+@media (max-width: 600px) {
+    .encabezado {
+        position: sticky !important;
+        top: 0 !important;
+        margin-bottom: -82px;
+    }
+}
