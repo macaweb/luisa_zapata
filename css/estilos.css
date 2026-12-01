@@ -4650,3 +4650,19 @@ html{scroll-behavior:smooth;}
 .foto-pestanas-1 {
     background-position: center 32% !important;
 }
+
+/* Corrección definitiva: mantener encabezado y navegación visibles al desplazarse */
+.encabezado {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 2000 !important;
+}
+@media (max-width: 600px) {
+    .encabezado {
+        position: -webkit-sticky !important;
+        position: sticky !important;
+        top: 0 !important;
+        align-self: stretch !important;
+    }
+}
