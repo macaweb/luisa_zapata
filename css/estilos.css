@@ -4116,3 +4116,30 @@ body.seleccion-abierta {
         transition: none !important;
     }
 }
+
+/* LABIOS: un único tratamiento con presencia a todo lo ancho de la sección */
+@media (min-width: 601px) {
+    .rejilla-labios {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+    .rejilla-labios .tarjeta-servicio {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: none;
+    }
+}
+@media (min-width: 1100px) {
+    .rejilla-labios .tarjeta-servicio {
+        min-height: 390px;
+        grid-template-columns: minmax(300px, .9fr) minmax(0, 1.1fr);
+    }
+    .rejilla-labios .foto-servicio {
+        min-height: 390px;
+    }
+    .rejilla-labios .contenido-servicio {
+        padding: 38px 42px;
+    }
+}
