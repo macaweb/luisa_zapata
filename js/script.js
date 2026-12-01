@@ -22,7 +22,7 @@
  boton.className="enlace-ver-seleccion seleccion-flotante";
  boton.setAttribute("aria-label","Abrir mi selección");
  boton.hidden=true;
-  boton.innerHTML='<svg class="icono-seleccion" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 19.5c3.1-6.2 7.1-9.3 12-9.3s8.9 3.1 12 9.3"/><path d="M7.5 15.2 5.8 11M12 11.5 11.2 6.8M17 10.3 17.2 5.5M22 11.5 23.4 7M26 15.2 28.3 11"/><path d="M8 21.5c2.5 2.2 5.2 3.3 8 3.3s5.5-1.1 8-3.3"/></svg><span>Mi selección</span><span class="carrito-contador">0</span>';
+  boton.innerHTML='<svg class="icono-seleccion" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 19.5c3.1-6.2 7.1-9.3 12-9.3s8.9 3.1 12 9.3"/><path d="M7.5 15.2 5.8 11M12 11.5 11.2 6.8M17 10.3 17.2 5.5M22 11.5 23.4 7M26 15.2 28.3 11"/><path d="M8 21.5c2.5 2.2 5.2 3.3 8 3.3s5.5-1.1 8-3.3"/></svg><span class="seleccion-resumen">Mi selección</span><span class="carrito-contador">0</span>';
  document.body.append(boton);
  const panel=document.createElement("div");panel.className="carrito-panel";panel.hidden=true;
  panel.innerHTML='<section class="carrito-ventana" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito"><div class="carrito-cabecera"><h2 id="titulo-carrito">Agendar tu cita</h2><button type="button" class="carrito-cerrar" aria-label="Cerrar selección">×</button></div><div class="carrito-contenido"></div><div class="carrito-total"><span>Total de servicios con precio</span><strong>$0</strong></div><form class="formulario-cita"><label>Nombre completo<input name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required maxlength="90"></label><label>Número de celular<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="Tu número de contacto" required maxlength="20"></label><div class="campo-fecha"><label for="fecha-cita">Fecha preferida</label><input id="fecha-cita" name="fecha" type="text" placeholder="Selecciona una fecha" autocomplete="off" readonly required aria-haspopup="dialog" aria-expanded="false"><div class="calendario-personalizado" hidden><div class="calendario-cabecera"><button type="button" class="calendario-mes-anterior" aria-label="Mes anterior">‹</button><strong class="calendario-titulo"></strong><button type="button" class="calendario-mes-siguiente" aria-label="Mes siguiente">›</button></div><div class="calendario-dias-semana"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div><div class="calendario-dias"></div><button type="button" class="calendario-confirmar" disabled><span class="icono-confirmacion" aria-hidden="true">✓</span><span>Confirmar fecha</span></button><p class="calendario-pie">Selecciona el día que prefieras para tu cita</p></div></div><div class="campo-horario"><span class="etiqueta-horario">Franja horaria preferida</span><div class="opciones-horario" role="group" aria-label="Franja horaria preferida"><label class="opcion-horario"><input type="radio" name="hora" value="En la mañana" required><span>Mañana</span></label><label class="opcion-horario"><input type="radio" name="hora" value="En la tarde" required><span>Tarde</span></label></div></div><fieldset class="selector-modalidad"><legend>¿Dónde deseas tu servicio?</legend><div class="opciones-modalidad"><label class="opcion-modalidad"><input type="radio" name="modalidad" value="En el estudio" required><span class="modalidad-contenido"><span class="modalidad-icono" aria-hidden="true">⌂</span><span class="modalidad-texto"><strong>En el estudio</strong><small>Te atendemos en nuestro espacio</small></span><span class="modalidad-check" aria-hidden="true">✓</span></span></label><label class="opcion-modalidad"><input type="radio" name="modalidad" value="A domicilio" required><span class="modalidad-contenido"><span class="modalidad-icono modalidad-icono-casa" aria-hidden="true">⌖</span><span class="modalidad-texto"><strong>A domicilio</strong><small>Vamos hasta donde estés</small></span><span class="modalidad-check" aria-hidden="true">✓</span></span></label></div></fieldset><div class="campo-direccion" hidden><label>Dirección<input name="direccion" type="text" autocomplete="street-address" placeholder="Ej. Calle 45 # 12-30"></label><label>Barrio<input name="barrio" type="text" autocomplete="address-level3" placeholder="Nombre del barrio"></label></div><label>Observaciones (opcional)<textarea name="observaciones" rows="2" maxlength="300" placeholder="Cuéntanos si tienes alguna preferencia"></textarea></label><button type="submit" class="carrito-enviar">Solicitar cita</button></form><p class="carrito-ayuda">Tu solicitud se enviará a Luisa para confirmar disponibilidad y detalles de la cita.</p></section>';
@@ -40,7 +40,9 @@
 
  function render(){
   boton.querySelector(".carrito-contador").textContent=carrito.length;
-  boton.hidden=carrito.length===0;
+  const resumen=boton.querySelector(".seleccion-resumen");
+  if(resumen){const nombres=carrito.map(x=>x.nombre);resumen.textContent=nombres.length?`${nombres.length} ${nombres.length===1?"servicio seleccionado":"servicios seleccionados"} · ${cop(carrito.reduce((s,x)=>s+(x.precio||0),0))}`:"Mi selección";}
+  boton.hidden=carrito.length===0||!panel.hidden;
   panel.querySelectorAll(".agenda-continuar").forEach(b=>{b.hidden=carrito.length===0;b.querySelector(".agenda-cantidad").textContent=carrito.length;});
   panel.querySelector(".carrito-total strong").textContent=cop(carrito.reduce((s,x)=>s+(x.precio||0),0));
   if(!carrito.length){contenido.innerHTML='<p class="carrito-vacio">Aún no has añadido servicios. Explora los tratamientos y elige los que te interesen.</p>';return;}
@@ -117,7 +119,8 @@
     const destino=copia.querySelector(".precio-servicio");
     if(nombre&&destino){
      const digits=precio?.textContent.replace(/[^0-9]/g,"")||"";
-     crearBoton(destino,nombre,digits?Number(digits):null,"agenda-"+id+"-"+i);
+     const botonOriginal=original.querySelector(".boton-anadir-servicio");
+     crearBoton(destino,nombre,digits?Number(digits):null,botonOriginal?.dataset.itemId||("servicio-"+i));
     }
     lista.append(copia);
    });
@@ -143,12 +146,14 @@
   document.body.classList.add("seleccion-abierta");
   document.body.style.top="-"+posicionScrollGuardada+"px";
   panel.hidden=false;
+  boton.hidden=true;
   render();
   if(vista==="seleccion")mostrarConfirmacion();else mostrarCategorias();
  }
  function cerrarPanelSeleccion(){
   if(panel.hidden)return;
   panel.hidden=true;
+  boton.hidden=carrito.length===0;
   document.body.classList.remove("seleccion-abierta");
   document.body.style.top="";
   window.scrollTo(0,posicionScrollGuardada);
