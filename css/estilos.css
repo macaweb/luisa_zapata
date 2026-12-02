@@ -5802,3 +5802,20 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-repeat: no-repeat !important;
     }
 }
+
+
+/* PC: MOSTRAR LAS FOTOGRAFÍAS COMPLETAS, SIN RECORTARLAS */
+@media (min-width: 901px) {
+    .tarjeta-servicio .foto-servicio,
+    .tarjeta-simple .foto-servicio {
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-color: #eee8e1;
+        aspect-ratio: 4 / 3;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        align-self: start !important;
+    }
+}
