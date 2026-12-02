@@ -5208,3 +5208,197 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         padding: 12px 4px !important;
     }
 }
+
+
+/* CIERRE EDITORIAL CÁLIDO · CTA + PIE DE PÁGINA · 02 DIC 2026 */
+/* La invitación y el footer pasan a una paleta marfil, arena y tinta. */
+.seccion-contacto {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden;
+    margin: clamp(48px, 7vw, 86px) clamp(14px, 3%, 42px) 0 !important;
+    padding: clamp(42px, 6vw, 72px) 24px !important;
+    border: 1px solid #e6d9cd !important;
+    border-radius: 4px !important;
+    background: linear-gradient(125deg, #f7f2ec 0%, #eee4da 58%, #f8f5f1 100%) !important;
+    color: #302720 !important;
+    box-shadow: 0 16px 42px rgba(75, 56, 40, .07) !important;
+}
+.seccion-contacto::before,
+.seccion-contacto::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 190px;
+    height: 190px;
+    border: 1px solid rgba(151, 119, 91, .16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+.seccion-contacto::before { top: -125px; right: -55px; }
+.seccion-contacto::after { bottom: -150px; left: -75px; }
+.seccion-contacto .contacto-intro { position: relative; z-index: 1; }
+.seccion-contacto .contacto-intro .subtitulo {
+    color: #96775e !important;
+    font-size: 9px !important;
+    font-weight: 600;
+    letter-spacing: 2.8px !important;
+}
+.seccion-contacto h2 {
+    color: #302720 !important;
+    font-family: Georgia, 'Times New Roman', serif !important;
+    font-size: clamp(32px, 4vw, 49px) !important;
+    line-height: 1.12 !important;
+    font-weight: 400 !important;
+}
+.seccion-contacto .contacto-intro > p:last-child {
+    color: #76685d !important;
+    font-size: 13px !important;
+    line-height: 1.8 !important;
+}
+.seccion-contacto .boton-claro {
+    background: #302720 !important;
+    color: #fff !important;
+    border: 1px solid #302720 !important;
+    box-shadow: 0 8px 18px rgba(48,39,32,.14);
+}
+.seccion-contacto .boton-claro:hover {
+    background: #554336 !important;
+    border-color: #554336 !important;
+    color: #fff !important;
+}
+
+/* Footer claro: marca con presencia y enlaces que se reconocen como botones. */
+.pie-pagina {
+    background: #eee7df !important;
+    color: #302720 !important;
+    grid-template-columns: minmax(250px, .9fr) minmax(0, 1.5fr) !important;
+    gap: clamp(28px, 5vw, 72px) !important;
+    padding-top: clamp(48px, 6vw, 76px) !important;
+}
+.pie-pagina::before {
+    top: -205px !important;
+    right: -125px !important;
+    border-color: rgba(142, 108, 80, .17) !important;
+    box-shadow: 0 0 0 35px rgba(142,108,80,.035), 0 0 0 75px rgba(142,108,80,.025) !important;
+}
+.footer-marca {
+    gap: 20px !important;
+    align-self: center;
+}
+.pie-pagina .frase-footer {
+    max-width: 360px !important;
+    color: #514237 !important;
+    font-size: clamp(27px, 3.2vw, 40px) !important;
+    line-height: 1.18 !important;
+    letter-spacing: -.45px;
+}
+.logo-footer .logo-nombre {
+    color: #302720 !important;
+    font-size: clamp(23px, 2.5vw, 31px) !important;
+    font-weight: 600 !important;
+    letter-spacing: 3.5px !important;
+}
+.logo-footer small {
+    color: #96775e !important;
+    font-size: 9px !important;
+    letter-spacing: 4.2px !important;
+}
+.pie-pagina .footer-contactos {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+}
+.pie-pagina .footer-contacto {
+    position: relative;
+    min-height: 78px !important;
+    padding: 16px 17px !important;
+    gap: 13px !important;
+    border: 1px solid #e2d5c9 !important;
+    border-radius: 5px !important;
+    background: linear-gradient(145deg, #fffdfa, #f8f3ed) !important;
+    color: #302720 !important;
+    box-shadow: 0 5px 14px rgba(72,54,39,.055), inset 0 1px 0 rgba(255,255,255,.9) !important;
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease !important;
+}
+.pie-pagina .footer-contacto:hover {
+    opacity: 1 !important;
+    transform: translateY(-4px) !important;
+    border-color: #cbb6a3 !important;
+    box-shadow: 0 12px 24px rgba(72,54,39,.12), inset 0 1px 0 #fff !important;
+}
+.pie-pagina .footer-contacto:focus-visible {
+    outline: 2px solid #9b806d;
+    outline-offset: 3px;
+}
+.pie-pagina .footer-contacto img {
+    flex: 0 0 25px !important;
+    width: 25px !important;
+    height: 25px !important;
+    margin: 0 !important;
+    filter: none !important;
+    opacity: 1 !important;
+    object-fit: contain !important;
+}
+.pie-pagina .footer-contacto span {
+    gap: 4px !important;
+}
+.pie-pagina .footer-contacto small {
+    color: #96775e !important;
+    font-size: 8px !important;
+    letter-spacing: 1.6px !important;
+}
+.pie-pagina .footer-contacto strong {
+    color: #382e27 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.45 !important;
+}
+.pie-pagina .footer-legal {
+    background: #e5dbd1 !important;
+    border-top: 1px solid #d9cbbf !important;
+}
+.pie-pagina .footer-legal p {
+    color: #78695e !important;
+}
+@media (max-width: 700px) {
+    .seccion-contacto {
+        margin: 42px 14px 0 !important;
+        padding: 42px 20px !important;
+        border-radius: 4px !important;
+    }
+    .seccion-contacto h2 { font-size: clamp(31px, 8vw, 40px) !important; }
+    .pie-pagina {
+        grid-template-columns: 1fr !important;
+        gap: 28px !important;
+        margin-top: 34px !important;
+        padding: 42px 20px 0 !important;
+    }
+    .footer-marca {
+        align-items: center !important;
+        text-align: center !important;
+        gap: 16px !important;
+    }
+    .pie-pagina .frase-footer {
+        max-width: 330px !important;
+        font-size: 30px !important;
+    }
+    .logo-footer { align-items: center !important; }
+    .logo-footer .logo-nombre { font-size: 24px !important; }
+    .pie-pagina .footer-contactos {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+    }
+    .pie-pagina .footer-contacto {
+        min-height: 72px !important;
+        padding: 14px 16px !important;
+    }
+    .pie-pagina .footer-legal {
+        margin: 12px -20px 0 !important;
+        padding: 17px 20px !important;
+        text-align: center;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .pie-pagina .footer-contacto { transition: none !important; }
+    .pie-pagina .footer-contacto:hover { transform: none !important; }
+}
