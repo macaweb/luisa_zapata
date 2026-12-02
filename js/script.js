@@ -66,13 +66,10 @@
  vistaDetalle.innerHTML='<button type="button" class="agenda-volver">← Todas las categorías</button><div class="agenda-detalle-cabecera"><p class="agenda-etiqueta"></p><h3></h3><p></p></div><div class="agenda-detalle-lista"></div><button type="button" class="agenda-continuar" hidden>Ver mi selección <span class="agenda-cantidad">0</span></button><button type="button" class="agenda-seleccion-resumen" hidden><span class="agenda-resumen-texto"></span><span aria-hidden="true">Ver selección →</span></button>';
  const confirmacion=document.createElement("section");
  confirmacion.className="agenda-confirmacion";
- const volverCategorias=document.createElement("button");
- volverCategorias.type="button";volverCategorias.className="agenda-volver agenda-volver-confirmacion";
- volverCategorias.textContent="← Seguir explorando servicios";
  const contenidoExistente=panel.querySelector(".carrito-contenido");
  const totalExistente=panel.querySelector(".carrito-total");
  const formularioExistente=panel.querySelector(".formulario-cita");
- confirmacion.append(volverCategorias,contenidoExistente,totalExistente,formularioExistente);
+ confirmacion.append(contenidoExistente,totalExistente,formularioExistente);
  confirmacion.hidden=true;
  ventanaAgenda.append(vistaCategorias,vistaDetalle,confirmacion);
  function crearTarjetaCategoria(id,titulo,descripcion,foto){
@@ -140,7 +137,6 @@
  vistaDetalle.querySelector(".agenda-volver").addEventListener("click",mostrarCategorias);
  vistaCategorias.querySelector(".agenda-seleccion-resumen").addEventListener("click",mostrarConfirmacion);
  vistaDetalle.querySelector(".agenda-seleccion-resumen").addEventListener("click",mostrarConfirmacion);
- volverCategorias.addEventListener("click",mostrarCategorias);
  vistaCategorias.querySelector(".agenda-continuar").addEventListener("click",mostrarConfirmacion);
  vistaDetalle.querySelector(".agenda-continuar").addEventListener("click",mostrarConfirmacion);
 
