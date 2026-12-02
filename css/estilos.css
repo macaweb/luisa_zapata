@@ -5619,7 +5619,7 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         max-width: none;
         min-width: 0;
         grid-column: auto !important;
-        grid-template-columns: minmax(210px, .82fr) minmax(0, 1.18fr);
+        grid-template-columns: minmax(240px, 1fr) minmax(0, 1fr);
     }
     .tarjeta-lifting {
         grid-column: auto !important;
@@ -5629,7 +5629,7 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
     .rejilla-facial .tarjeta-servicio:first-child {
         grid-column: auto !important;
-        grid-template-columns: minmax(210px, .82fr) minmax(0, 1.18fr);
+        grid-template-columns: minmax(240px, 1fr) minmax(0, 1fr);
     }
     .rejilla-facial .tarjeta-servicio:first-child .foto-servicio { min-height: 100%; }
     .rejilla-facial .tarjeta-servicio:not(:first-child) { min-height: 340px; }
