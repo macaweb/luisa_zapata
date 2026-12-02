@@ -5688,3 +5688,103 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         min-height: 0 !important;
     }
 }
+
+
+/* CORRECCIÓN DE TARJETAS EN PC · CONTENIDO Y PRECIOS DENTRO DE CADA TARJETA */
+@media (min-width: 901px) {
+    .rejilla-servicios,
+    .rejilla-pestanas,
+    .rejilla-facial,
+    .rejilla-labios {
+        width: 100%;
+        max-width: 1080px !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        align-items: stretch;
+        gap: 26px;
+    }
+
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-facial .tarjeta-servicio:first-child {
+        display: grid !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        grid-column: 1 / -1 !important;
+        grid-template-columns: minmax(300px, .78fr) minmax(0, 1.22fr) !important;
+        align-items: stretch;
+    }
+
+    .tarjeta-lifting {
+        width: 100% !important;
+        max-width: none !important;
+        grid-column: 1 / -1 !important;
+        justify-self: stretch !important;
+    }
+
+    .tarjeta-servicio .foto-servicio {
+        width: 100%;
+        min-width: 0;
+        min-height: 330px;
+        height: 100%;
+        align-self: stretch;
+    }
+
+    .tarjeta-servicio .contenido-servicio {
+        width: 100%;
+        min-width: 0;
+        padding: clamp(24px, 3vw, 38px);
+        overflow-wrap: anywhere;
+    }
+
+    .tarjeta-servicio h3,
+    .tarjeta-servicio p,
+    .tarjeta-servicio li,
+    .tarjeta-servicio h4 {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .precio-servicio {
+        width: 100% !important;
+        min-width: 0;
+        max-width: 100%;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 14px;
+        padding: 15px 18px !important;
+        margin-top: auto;
+    }
+
+    .precio-servicio span {
+        flex: 0 1 auto;
+        min-width: 0;
+    }
+
+    .precio-servicio strong {
+        flex: 0 1 auto !important;
+        min-width: 0;
+        max-width: 100%;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+        text-align: right;
+        line-height: 1.25;
+        font-size: clamp(19px, 1.7vw, 23px) !important;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-facial .tarjeta-servicio:first-child {
+        grid-template-columns: minmax(260px, .72fr) minmax(0, 1.28fr) !important;
+    }
+    .tarjeta-servicio .foto-servicio { min-height: 290px; }
+}
+
+@media (min-width: 1101px) {
+    .tarjeta-servicio .contenido-servicio { padding: 34px 38px; }
+    .tarjeta-servicio .foto-servicio { min-height: 360px; }
+}
