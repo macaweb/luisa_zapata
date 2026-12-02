@@ -5602,3 +5602,61 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         text-align: center !important;
     }
 }
+
+
+/* TARJETAS DE SERVICIOS EN ESCRITORIO: ANCHOS UNIFORMES Y SIN TARJETAS ESTRECHAS */
+@media (min-width: 1100px) {
+    .rejilla-servicios,
+    .rejilla-pestanas,
+    .rejilla-facial {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: stretch;
+    }
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        grid-column: auto !important;
+        grid-template-columns: minmax(210px, .82fr) minmax(0, 1.18fr);
+    }
+    .tarjeta-lifting {
+        grid-column: auto !important;
+        width: 100%;
+        max-width: none;
+        justify-self: stretch;
+    }
+    .rejilla-facial .tarjeta-servicio:first-child {
+        grid-column: auto !important;
+        grid-template-columns: minmax(210px, .82fr) minmax(0, 1.18fr);
+    }
+    .rejilla-facial .tarjeta-servicio:first-child .foto-servicio { min-height: 100%; }
+    .rejilla-facial .tarjeta-servicio:not(:first-child) { min-height: 340px; }
+    .rejilla-labios {
+        grid-template-columns: 1fr !important;
+        max-width: 900px;
+    }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+    .rejilla-servicios,
+    .rejilla-pestanas,
+    .rejilla-facial {
+        grid-template-columns: 1fr !important;
+        max-width: 850px;
+    }
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio {
+        grid-column: auto !important;
+        width: 100%;
+        max-width: none;
+        grid-template-columns: minmax(240px, .8fr) minmax(0, 1.2fr);
+    }
+    .tarjeta-lifting { grid-column: auto !important; max-width: none; }
+    .rejilla-facial .tarjeta-servicio:first-child {
+        grid-column: auto !important;
+        grid-template-columns: minmax(240px, .8fr) minmax(0, 1.2fr);
+    }
+    .rejilla-labios { grid-template-columns: 1fr !important; max-width: 850px; }
+}
