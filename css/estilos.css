@@ -5789,34 +5789,35 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     .tarjeta-servicio .foto-servicio { min-height: 360px; }
 }
 
-/* MISMO ENCUADRE DE FOTOGRAFÍAS FACIALES EN PC Y MÓVIL */
+/* PC: FOTOGRAFÍAS FACIAL Y LABIOS MÁS GRANDES Y A LA ALTURA DE LA TARJETA.
+   Se deja intacta la presentación de Pestañas. */
 @media (min-width: 901px) {
-    .rejilla-facial .foto-servicio,
-    .rejilla-labios .foto-servicio {
-        aspect-ratio: 4 / 3 !important;
-        height: auto !important;
-        min-height: 0 !important;
-        max-height: none !important;
-        align-self: start !important;
-        background-size: cover !important;
-        background-repeat: no-repeat !important;
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-labios .tarjeta-servicio,
+    .rejilla-labios .tarjeta-simple {
+        grid-template-columns: minmax(360px, 1.05fr) minmax(0, 1fr) !important;
+        align-items: stretch !important;
     }
-}
 
-
-/* PC: AJUSTAR SOLO LAS IMÁGENES DE FACIAL Y LABIOS, SIN ALTERAR PESTAÑAS */
-@media (min-width: 901px) {
     .rejilla-facial .foto-servicio,
     .rejilla-labios .foto-servicio {
+        display: block;
         width: 100% !important;
-        aspect-ratio: 4 / 3 !important;
-        height: auto !important;
-        min-height: 0 !important;
+        height: 100% !important;
+        min-height: 390px !important;
         max-height: none !important;
-        align-self: start !important;
-        background-size: contain !important;
+        aspect-ratio: auto !important;
+        align-self: stretch !important;
+        background-size: cover !important;
         background-position: center center !important;
         background-repeat: no-repeat !important;
         background-color: #eee8e1;
+    }
+}
+
+@media (min-width: 1200px) {
+    .rejilla-facial .foto-servicio,
+    .rejilla-labios .foto-servicio {
+        min-height: 430px !important;
     }
 }
