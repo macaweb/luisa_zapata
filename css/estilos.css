@@ -5788,3 +5788,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     .tarjeta-servicio .contenido-servicio { padding: 34px 38px; }
     .tarjeta-servicio .foto-servicio { min-height: 360px; }
 }
+
+/* MISMO ENCUADRE DE FOTOGRAFÍAS FACIALES EN PC Y MÓVIL */
+@media (min-width: 901px) {
+    .rejilla-facial .foto-servicio,
+    .rejilla-labios .foto-servicio {
+        aspect-ratio: 4 / 3 !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        align-self: start !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+    }
+}
