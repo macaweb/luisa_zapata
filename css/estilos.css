@@ -5566,3 +5566,39 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
 @media (prefers-reduced-motion: reduce) {
     .pie-pagina .footer-contacto { transition: none !important; }
 }
+
+
+/* PORTADA EN MÓVIL: CONTENIDO CENTRADO */
+@media (max-width: 600px) {
+    .contenido-portada {
+        width: 100% !important;
+        max-width: 480px !important;
+        margin-inline: auto !important;
+        text-align: center !important;
+        align-items: center !important;
+    }
+    .portada .subtitulo,
+    .portada h1,
+    .portada .descripcion {
+        text-align: center !important;
+    }
+    .portada .descripcion {
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    .portada .acciones-portada {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .portada .aviso-agendar-portada {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+    .portada .aviso-agendar-contenido {
+        align-items: center !important;
+        text-align: center !important;
+    }
+}
