@@ -5159,3 +5159,52 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     .tarjeta-servicio, .boton-encabezado, .footer-contacto { transition: none !important; }
 }
 
+
+
+/* AJUSTE FINAL: iconos alineados junto a sus textos en el pie */
+.pie-pagina .footer-contactos {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 8px 30px !important;
+}
+.pie-pagina .footer-contacto {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 13px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 14px 0 !important;
+    text-align: left !important;
+}
+.pie-pagina .footer-contacto img {
+    position: static !important;
+    display: block !important;
+    flex: 0 0 21px !important;
+    width: 21px !important;
+    height: 21px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+}
+.pie-pagina .footer-contacto span {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+    text-align: left !important;
+}
+@media (max-width: 600px) {
+    .pie-pagina .footer-contactos {
+        grid-template-columns: 1fr !important;
+        gap: 2px !important;
+    }
+    .pie-pagina .footer-contacto {
+        justify-content: flex-start !important;
+        padding: 12px 4px !important;
+    }
+}
