@@ -5981,3 +5981,32 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
   .tarjeta-servicio .foto-servicio,
   .tarjeta-simple .foto-servicio { min-height: 480px !important; }
 }
+
+
+/* CORRECCIÓN DE ENCUADRE EN PC · 03-12-2026
+   Las fotos faciales llenan su panel sin bandas vacías.
+   Las fotos de pestañas recuperan el encuadre cercano de móvil.
+   No altera las reglas de la vista móvil. */
+@media (min-width: 901px) {
+    .rejilla-facial .foto-servicio {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 440px !important;
+        max-height: none !important;
+        padding: 0 !important;
+        display: block !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+        background-color: #eee8e1 !important;
+    }
+
+    .rejilla-facial .foto-dermapen { background-position: center 48% !important; }
+    .rejilla-facial .foto-peeling { background-position: center 52% !important; }
+    .rejilla-facial .foto-limpieza { background-position: center 38% !important; }
+    .rejilla-facial .foto-dermaplaning { background-position: center 42% !important; }
+
+    .rejilla-pestanas .foto-servicio {
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+    }
+}
