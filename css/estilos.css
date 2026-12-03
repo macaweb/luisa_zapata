@@ -5821,3 +5821,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         min-height: 430px !important;
     }
 }
+
+
+/* HIDRALIPS: acercamiento para que los labios sean el punto focal */
+.rejilla-labios .foto-hidralips {
+    background-size: 130% auto !important;
+    background-position: center 54% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-labios .foto-hidralips {
+        background-size: 135% auto !important;
+        background-position: center 54% !important;
+    }
+}
