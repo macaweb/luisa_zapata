@@ -5835,3 +5835,102 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 54% !important;
     }
 }
+
+
+/* AJUSTE VISUAL DE FOTOGRAFÍAS EN TARJETAS · ESCRITORIO */
+@media (min-width: 901px) {
+    .rejilla-servicios,
+    .rejilla-pestanas,
+    .rejilla-facial,
+    .rejilla-labios {
+        width: min(100% - 48px, 1120px) !important;
+        max-width: 1120px !important;
+        margin-inline: auto !important;
+        gap: 30px !important;
+    }
+
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-facial .tarjeta-servicio:first-child,
+    .rejilla-labios .tarjeta-servicio {
+        grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr) !important;
+        min-height: 420px !important;
+        overflow: hidden !important;
+        border-radius: 18px !important;
+        align-items: stretch !important;
+    }
+
+    .tarjeta-servicio .foto-servicio,
+    .tarjeta-simple .foto-servicio {
+        display: block !important;
+        position: relative;
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 420px !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        align-self: stretch !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+        background-color: #eee8e1 !important;
+        background-position: center center !important;
+    }
+
+    .tarjeta-servicio .contenido-servicio {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-width: 0;
+        padding: clamp(28px, 3vw, 42px) !important;
+    }
+
+    .rejilla-pestanas .foto-pestanas-1 { background-position: center 42% !important; }
+    .rejilla-pestanas .foto-pestanas-2 { background-position: center 40% !important; }
+    .rejilla-pestanas .foto-pestanas-3 { background-position: center 44% !important; }
+    .rejilla-pestanas .foto-pestanas-4 { background-position: center 42% !important; }
+    .rejilla-pestanas .foto-pestanas-5 { background-position: center 40% !important; }
+
+    .rejilla-facial .foto-dermapen { background-position: center 45% !important; }
+    .rejilla-facial .foto-peeling { background-position: center 48% !important; }
+    .rejilla-facial .foto-limpieza { background-position: center 42% !important; }
+    .rejilla-facial .foto-dermaplaning { background-position: center 42% !important; }
+    .rejilla-labios .foto-hidralips { background-position: center 54% !important; }
+
+    .tarjeta-servicio .foto-servicio::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(90deg, rgba(20,16,14,.035), transparent 28%, transparent 100%);
+    }
+}
+
+@media (min-width: 1200px) {
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-labios .tarjeta-servicio {
+        min-height: 460px !important;
+    }
+    .tarjeta-servicio .foto-servicio,
+    .tarjeta-simple .foto-servicio {
+        min-height: 460px !important;
+    }
+}
+
+/* En pantallas medianas se conserva una proporción equilibrada sin estrechar las fotos. */
+@media (min-width: 901px) and (max-width: 1100px) {
+    .tarjeta-servicio,
+    .tarjeta-simple,
+    .rejilla-facial .tarjeta-servicio,
+    .rejilla-facial .tarjeta-servicio:first-child,
+    .rejilla-labios .tarjeta-servicio {
+        grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr) !important;
+        min-height: 380px !important;
+    }
+    .tarjeta-servicio .foto-servicio,
+    .tarjeta-simple .foto-servicio {
+        min-height: 380px !important;
+    }
+}
