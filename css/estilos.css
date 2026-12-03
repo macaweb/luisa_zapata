@@ -5934,3 +5934,50 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         min-height: 380px !important;
     }
 }
+
+
+/* AJUSTE DEFINITIVO PC: FOTOS COMPLETAS, NÍTIDAS Y SIN RECORTES AGRESIVOS */
+@media (min-width: 901px) {
+  .rejilla-servicios,
+  .rejilla-pestanas,
+  .rejilla-facial,
+  .rejilla-labios {
+    max-width: 1180px !important;
+    gap: 28px !important;
+  }
+  .tarjeta-servicio,
+  .tarjeta-simple,
+  .rejilla-facial .tarjeta-servicio,
+  .rejilla-labios .tarjeta-servicio {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    min-height: 440px !important;
+    border: 1px solid rgba(143, 116, 94, .16) !important;
+    border-radius: 20px !important;
+    background: #fbf9f6 !important;
+    box-shadow: 0 12px 34px rgba(54, 40, 29, .07) !important;
+    overflow: hidden !important;
+  }
+  .tarjeta-servicio .foto-servicio,
+  .tarjeta-simple .foto-servicio {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 440px !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    background-color: #f1ece6 !important;
+    background-size: contain !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+  }
+  .tarjeta-servicio .contenido-servicio {
+    padding: clamp(28px, 3.2vw, 46px) !important;
+  }
+}
+@media (min-width: 1200px) {
+  .tarjeta-servicio,
+  .tarjeta-simple,
+  .rejilla-facial .tarjeta-servicio,
+  .rejilla-labios .tarjeta-servicio { min-height: 480px !important; }
+  .tarjeta-servicio .foto-servicio,
+  .tarjeta-simple .foto-servicio { min-height: 480px !important; }
+}
