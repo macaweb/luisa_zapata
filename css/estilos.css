@@ -6024,3 +6024,15 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 54% !important;
     }
 }
+
+
+/* HIDRALIPS · BAJAR EL ENCUADRE PARA NO CORTAR EL LABIO SUPERIOR */
+.rejilla-labios .foto-hidralips {
+    background-position: center 38% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-labios .foto-hidralips {
+        background-position: center 38% !important;
+    }
+}
