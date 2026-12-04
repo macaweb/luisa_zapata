@@ -6036,3 +6036,15 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 38% !important;
     }
 }
+
+
+/* HIDRALIPS · BAJAR 10 PUNTOS MÁS EL ENCUADRE */
+.rejilla-labios .foto-hidralips {
+    background-position: center 28% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-labios .foto-hidralips {
+        background-position: center 28% !important;
+    }
+}
