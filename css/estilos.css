@@ -6130,3 +6130,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 55% 28% !important;
     }
 }
+
+
+/* LIMPIEZA FACIAL · MOVER IMAGEN 10% A LA DERECHA SOLO EN PC */
+@media (min-width: 601px) {
+    .rejilla-facial .foto-limpieza {
+        background-position: 60% 38% !important;
+    }
+}
