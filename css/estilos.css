@@ -6146,3 +6146,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 65% 28% !important;
     }
 }
+
+
+/* LIFTING DE PESTAÑAS · BAJAR 10% SOLO EN PC */
+@media (min-width: 901px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-position: center 60% !important;
+    }
+}
