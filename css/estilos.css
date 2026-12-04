@@ -6060,3 +6060,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 58% 28% !important;
     }
 }
+
+
+/* LIFTING DE PESTAÑAS · SUBIR 3 PUNTOS EL ENCUADRE EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-position: center 43% !important;
+    }
+}
