@@ -6068,3 +6068,12 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 43% !important;
     }
 }
+
+
+/* LIFTING DE PESTAÑAS · ZOOM EN EL ROSTRO DE LA PACIENTE (SOLO MÓVIL) */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-size: 155% auto !important;
+        background-position: center 43% !important;
+    }
+}
