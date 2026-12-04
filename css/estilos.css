@@ -6086,3 +6086,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 38% !important;
     }
 }
+
+
+/* LIFTING DE PESTAÑAS · ENFOQUE EN EL OJO SIN CORTAR LAS PESTAÑAS */
+.rejilla-pestanas .foto-pestanas-5 {
+    background-size: 125% auto !important;
+    background-position: center 50% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-size: 135% auto !important;
+        background-position: center 50% !important;
+    }
+}
