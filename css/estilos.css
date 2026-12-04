@@ -6010,3 +6010,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-repeat: no-repeat !important;
     }
 }
+
+
+/* HIDRALIPS · ZOOM MÁS CERCANO EN LOS LABIOS */
+.rejilla-labios .foto-hidralips {
+    background-size: 165% auto !important;
+    background-position: center 54% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-labios .foto-hidralips {
+        background-size: 175% auto !important;
+        background-position: center 54% !important;
+    }
+}
