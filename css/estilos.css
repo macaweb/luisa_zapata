@@ -6048,3 +6048,15 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 28% !important;
     }
 }
+
+
+/* HIDRALIPS · DESPLAZAR EL ENCUADRE 8 PUNTOS HACIA LA IZQUIERDA */
+.rejilla-labios .foto-hidralips {
+    background-position: 58% 28% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-labios .foto-hidralips {
+        background-position: 58% 28% !important;
+    }
+}
