@@ -6154,3 +6154,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 60% !important;
     }
 }
+
+
+/* CORRECCIÓN DE DIRECCIÓN · LIMPIEZA FACIAL HACIA LA DERECHA EN PC Y MÓVIL */
+@media (min-width: 601px) {
+    .rejilla-facial .foto-limpieza {
+        background-position: 40% 38% !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .rejilla-facial .foto-limpieza {
+        background-position: 45% 28% !important;
+    }
+}
