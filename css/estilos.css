@@ -6100,3 +6100,17 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 50% !important;
     }
 }
+
+
+/* LIMPIEZA FACIAL PROFUNDA · SUBIR 10%, ACERCAR Y DESPLAZAR A LA IZQUIERDA */
+.rejilla-facial .foto-limpieza {
+    background-size: 110% auto !important;
+    background-position: 55% 48% !important;
+}
+
+@media (max-width: 600px) {
+    .rejilla-facial .foto-limpieza {
+        background-size: 135% auto !important;
+        background-position: 55% 48% !important;
+    }
+}
