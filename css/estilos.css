@@ -6114,3 +6114,19 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 55% 48% !important;
     }
 }
+
+
+/* LIMPIEZA FACIAL · CONSERVAR ENCUADRE ORIGINAL EN PC Y AJUSTAR SOLO MÓVIL */
+@media (min-width: 601px) {
+    .rejilla-facial .foto-limpieza {
+        background-size: cover !important;
+        background-position: center 38% !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .rejilla-facial .foto-limpieza {
+        background-size: 135% auto !important;
+        background-position: 55% 28% !important;
+    }
+}
