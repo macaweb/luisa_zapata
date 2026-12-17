@@ -6173,9 +6173,9 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
    Se conserva la ubicación del bloque y no se modifican los estilos móviles ni el contenido. */
 @media (min-width: 701px) {
     .portada .imagen-portada {
-        width: min(100%, 540px) !important;
+        width: min(100%, 600px) !important;
         aspect-ratio: 3 / 4 !important;
-        height: min(720px, calc(100vh - 100px)) !important;
+        height: min(800px, calc(100vh - 70px)) !important;
         max-width: 100% !important;
         margin: 0 !important;
         padding: 0 !important;
