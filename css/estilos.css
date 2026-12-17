@@ -6168,3 +6168,28 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 45% 28% !important;
     }
 }
+
+/* PORTADA: fotografía completa sin franjas laterales ni espacio inferior en escritorio.
+   Se conserva la ubicación del bloque y no se modifican los estilos móviles ni el contenido. */
+@media (min-width: 701px) {
+    .portada .imagen-portada {
+        width: auto !important;
+        aspect-ratio: 3 / 4 !important;
+        height: min(680px, calc(100vh - 118px)) !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: transparent !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .portada .imagen-portada img {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center center !important;
+    }
+}
