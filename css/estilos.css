@@ -6193,3 +6193,18 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         object-position: center center !important;
     }
 }
+
+
+/* LAMINADO DE CEJAS · PROPORCIÓN DE IMAGEN SOLO EN ESCRITORIO */
+@media (min-width: 901px) {
+    .rejilla-pestanas .tarjeta-laminado .foto-pestanas-6 {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 440px !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        background-size: cover !important;
+        background-position: center 42% !important;
+        background-repeat: no-repeat !important;
+    }
+}
