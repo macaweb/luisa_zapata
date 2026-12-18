@@ -6313,9 +6313,9 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
 }
 
 
-/* LAMINADO DE CEJAS · SUBIR EL ENCUADRE 10 PUNTOS SOLO EN MÓVIL */
+/* LAMINADO DE CEJAS · MOVER EL ENCUADRE 10 PUNTOS A LA DERECHA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .tarjeta-laminado .foto-laminado-cejas img {
-        object-position: center 44% !important;
+        object-position: 60% 44% !important;
     }
 }
