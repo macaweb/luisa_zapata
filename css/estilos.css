@@ -6264,8 +6264,8 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     object-position: center 25%;
 }
 
-/* DERMAPEN GLOW · REDUCIR ZOOM DE LA FOTOGRAFÍA 30% */
+/* DERMAPEN GLOW · IMAGEN LLENA LA TARJETA COMO LAS DEMÁS */
 .rejilla-facial .foto-dermapen {
-    background-size: 70% auto !important;
-    background-position: center center !important;
+    background-size: cover !important;
+    background-position: center 48% !important;
 }
