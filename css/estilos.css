@@ -6269,3 +6269,16 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     background-size: cover !important;
     background-position: center 48% !important;
 }
+
+/* LIMPIEZA FACIAL · RECUPERAR FOTO VISIBLE EN MÓVIL SIN TOCAR PC */
+@media (max-width: 600px) {
+    .rejilla-facial .foto-limpieza {
+        background-image: url('../img/limpieza-facial.jpg') !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+        background-position: center 38% !important;
+        padding: 0 !important;
+        aspect-ratio: 4 / 3 !important;
+        min-height: 0 !important;
+    }
+}
