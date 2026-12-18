@@ -6246,3 +6246,20 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         aspect-ratio: 16 / 9 !important;
     }
 }
+
+
+/* VIDEO DERMAPLANING · LLENA EL MARCO EN PC Y MÓVIL */
+.rejilla-facial .foto-dermaplaning {
+    position: relative !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+.rejilla-facial .video-dermaplaning {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
