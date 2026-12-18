@@ -6311,3 +6311,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         object-position: center 84% !important;
     }
 }
+
+
+/* LAMINADO DE CEJAS · BAJAR EL ENCUADRE 50% SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .tarjeta-laminado .foto-laminado-cejas img {
+        object-position: center 34% !important;
+    }
+}
