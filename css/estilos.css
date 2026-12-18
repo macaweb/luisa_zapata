@@ -6261,5 +6261,5 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 50%;
+    object-position: center 25%;
 }
