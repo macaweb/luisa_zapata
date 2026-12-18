@@ -6295,3 +6295,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         aspect-ratio: 4 / 3 !important;
     }
 }
+
+
+/* LIMPIEZA FACIAL · BAJAR EL ENCUADRE 10 PUNTOS SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-facial .foto-limpieza {
+        background-position: center 48% !important;
+    }
+}
