@@ -6208,3 +6208,12 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-repeat: no-repeat !important;
     }
 }
+
+
+/* ENCUADRE LAMINADO DE CEJAS: ALEJAR UN POCO LA FOTO Y MANTENER EL FOCO EN LAS CEJAS */
+.tarjeta-laminado .foto-pestanas-6 {
+    background-size: 90% auto !important;
+    background-position: center 46% !important;
+    background-repeat: no-repeat !important;
+    background-color: #eee8e1 !important;
+}
