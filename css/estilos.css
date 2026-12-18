@@ -6263,3 +6263,9 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     object-fit: cover;
     object-position: center 25%;
 }
+
+/* DERMAPEN GLOW · REDUCIR ZOOM DE LA FOTOGRAFÍA 30% */
+.rejilla-facial .foto-dermapen {
+    background-size: 70% auto !important;
+    background-position: center center !important;
+}
