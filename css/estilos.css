@@ -6217,3 +6217,32 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     background-repeat: no-repeat !important;
     background-color: #eee8e1 !important;
 }
+
+
+/* LAMINADO DE CEJAS · MOSTRAR LA FOTOGRAFÍA COMO IMAGEN REAL */
+.tarjeta-laminado .foto-laminado-cejas {
+    position: relative !important;
+    display: block !important;
+    min-height: 360px !important;
+    height: 100% !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #eee8e1 !important;
+}
+.tarjeta-laminado .foto-laminado-cejas img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 44% !important;
+}
+@media (max-width: 900px) {
+    .tarjeta-laminado .foto-laminado-cejas {
+        min-height: 0 !important;
+        height: auto !important;
+        aspect-ratio: 16 / 9 !important;
+    }
+}
