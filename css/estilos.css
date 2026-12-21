@@ -6333,6 +6333,13 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
+/* EFECTO PREMIUM · REDUCIR 10% EL ALTO SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-2 {
+        aspect-ratio: 40 / 27 !important;
+    }
+}
+
 /* LAMINADO DE CEJAS · MOVER EL ENCUADRE 10 PUNTOS A LA DERECHA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .tarjeta-laminado .foto-laminado-cejas img {
