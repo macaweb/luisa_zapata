@@ -6375,3 +6375,10 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-size: 150% auto !important;
     }
 }
+
+/* EFECTO PESTAÑINA · DESPLAZAR ENCUADRE 10% HACIA LA DERECHA SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-1 {
+        background-position: 40% 42% !important;
+    }
+}
