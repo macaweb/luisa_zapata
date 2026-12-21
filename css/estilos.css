@@ -7617,3 +7617,22 @@ body, .seccion-servicios, .seccion-cursos { background:#fff !important; color:#1
   .encabezado > .menu { border-top-color:rgba(255,255,255,.18) !important; }
   .encabezado > .menu a { color:#fff !important; }
 }
+
+
+/* CONTACTO · RESTAURAR CONTRASTE DEL MENSAJE PRINCIPAL */
+.seccion-contacto .contacto-intro .subtitulo {
+  color:#d7bd9f !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+.seccion-contacto .contacto-intro h2 {
+  color:#fffaf4 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:0 1px 12px rgba(0,0,0,.18);
+}
+.seccion-contacto .contacto-intro > p:last-child {
+  color:#e8ded4 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
