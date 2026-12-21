@@ -10,32 +10,35 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--ivory:#f8f2eb;--gold:#e5bd9b;--muted:#f0dfd0}
+    :root{color-scheme:dark;--ivory:#fff7ef;--gold:#f0bd91;--muted:#f4d9c3;--rose:#d99a7b;--champagne:#f5d5b5}
     *{box-sizing:border-box}
     html{min-height:100%;background:#171513}
     body{margin:0;min-height:100svh;font-family:'Jost',sans-serif;color:var(--ivory);background:#171513;overflow-x:hidden}
     .fondo{position:fixed;inset:0;z-index:0;overflow:hidden;background:#211b18}
     .fondo video{width:100%;height:100%;object-fit:cover;object-position:center}
-    .fondo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,14,12,.20),rgba(17,14,12,.25) 48%,rgba(17,14,12,.48)),linear-gradient(90deg,rgba(17,14,12,.08),transparent 50%,rgba(17,14,12,.08))}
+    .fondo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,14,12,.10),rgba(17,14,12,.16) 48%,rgba(17,14,12,.32)),linear-gradient(90deg,rgba(17,14,12,.03),transparent 50%,rgba(17,14,12,.03))}
     .pagina{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:clamp(42px,8vh,78px) 22px 24px}
     .marca{text-align:center;margin-bottom:clamp(34px,6vh,56px);animation:entrada .9s both}
     .marca .nombre{font-size:clamp(25px,5vw,36px);font-weight:400;letter-spacing:.23em;padding-left:.23em;line-height:1.2}
-    .marca .studio{margin-top:9px;font-size:10px;letter-spacing:.48em;padding-left:.48em;color:#f0c9a7}
+    .marca .studio{margin-top:9px;font-size:10px;letter-spacing:.48em;padding-left:.48em;color:#f4c49f}
     .marca .linea{width:42px;height:1px;background:var(--gold);margin:20px auto 0;opacity:.85}
     main{width:min(100%,430px);text-align:center}
     .eyebrow{font-size:10px;letter-spacing:.32em;color:#f0c9a7;margin:0 0 9px;text-transform:uppercase}
     h1{font-family:'Cormorant Garamond',serif;font-size:clamp(35px,7vw,48px);font-weight:400;line-height:1.04;margin:0 0 12px;text-shadow:0 2px 18px #0005}
     .intro{font-size:13px;line-height:1.7;color:#f0e8e0;font-weight:300;margin:0 auto 27px;max-width:330px}
     .enlaces{display:grid;gap:11px}
-    .enlace{min-height:57px;display:flex;align-items:center;gap:14px;padding:10px 19px;border:1px solid rgba(242,225,210,.43);border-radius:5px;background:rgba(25,21,18,.20);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff8f1;text-decoration:none;transition:background .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease;text-align:left}
+    .enlace{min-height:57px;display:flex;align-items:center;gap:14px;padding:10px 19px;border:1px solid rgba(247,210,181,.58);border-radius:5px;background:linear-gradient(110deg,rgba(45,31,25,.30),rgba(32,25,22,.20));box-shadow:0 5px 18px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,244,232,.10);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(10px);color:#fff8f1;text-decoration:none;transition:background .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease;text-align:left}
     .enlace:hover{background:rgba(231,211,193,.17);border-color:rgba(242,225,210,.78);transform:translateY(-2px);box-shadow:0 8px 24px #0003}
-    .icono{width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;color:#f0c49e}
+    .icono{width:32px;height:32px;flex:0 0 32px;display:grid;place-items:center;color:#f4bd91}
     .icono svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
     .texto{flex:1;display:flex;flex-direction:column;gap:1px}
     .texto strong{font-size:13px;font-weight:500;letter-spacing:.04em}
-    .texto small{font-size:10px;color:#ead7c7;font-weight:300;letter-spacing:.04em}
-    .flecha{font-size:18px;color:#efc29c;font-weight:300}
-    .principal{background:rgba(226,202,181,.24);border-color:rgba(235,213,194,.72)}
+    .texto small{font-size:10px;color:#f2d7c1;font-weight:300;letter-spacing:.04em}
+    .flecha{font-size:18px;color:#f4bd91;font-weight:300}
+    .principal{background:linear-gradient(105deg,rgba(190,126,91,.43),rgba(125,82,65,.30));border-color:rgba(255,218,185,.88);box-shadow:0 7px 24px rgba(28,15,10,.22),inset 0 1px 0 rgba(255,239,222,.24)}
+    .principal .icono,.principal .flecha{color:#ffd0a6}
+    .enlace:focus-visible{outline:2px solid var(--champagne);outline-offset:3px}
+    .texto strong{text-shadow:0 1px 8px rgba(0,0,0,.25)}
     .separador{font-size:9px;letter-spacing:.28em;color:#f0c9a7;margin:21px 0 12px}
     .pie{margin-top:auto;padding-top:34px;text-align:center;color:rgba(246,235,225,.7);font-size:9px;letter-spacing:.2em}
     .pie span{display:block;color:#edc29e;font-size:10px;letter-spacing:.28em;margin-bottom:7px}
@@ -84,11 +87,11 @@
       <h1>Tu belleza, tu esencia.</h1>
       <p class="intro">Un espacio para realzar lo mejor de ti. Conecta con nosotros y encuentra tu próximo momento de cuidado.</p>
       <nav class="enlaces" aria-label="Enlaces de Luisa Zapata Beauty Studio">
-      <a class="enlace" href="../index.html">
+      <a class="enlace principal" href="../index.html">
         <span class="icono"><svg viewBox="0 0 24 24"><path d="M4 19.5V8l8-4 8 4v11.5"/><path d="M9 19.5v-7h6v7M3 19.5h18"/></svg></span>
         <span class="texto"><strong>Conoce nuestro Beauty Studio</strong><small>Explora tratamientos y servicios</small></span><span class="flecha">›</span>
       </a>
-        <a class="enlace principal" href="https://wa.me/573046366517" target="_blank" rel="noopener noreferrer">
+        <a class="enlace" href="https://wa.me/573046366517" target="_blank" rel="noopener noreferrer">
           <span class="icono"><svg viewBox="0 0 24 24"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"/><path d="M8.3 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .3.1.4.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3-.1.5.5.9 1.2 1.6 2.1 2.1.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4 0 .3-.2 1.1-.7 1.5-.4.4-1 .6-1.6.5-1-.1-2.3-.7-3.5-1.8-1.3-1.1-2.1-2.5-2.3-3.4-.2-.8.1-1.5.6-2.2Z"/></svg></span>
           <span class="texto"><strong>Envía tu selección por WhatsApp</strong><small>Cuéntanos qué servicios te interesan</small></span><span class="flecha">›</span>
         </a>
