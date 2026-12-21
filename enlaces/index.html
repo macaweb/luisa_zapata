@@ -3,108 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#11100f">
-  <meta name="description" content="Luisa Zapata Beauty Studio. Descubre nuestros tratamientos, agenda tu cita y conecta con nosotros.">
-  <title>Luisa Zapata · Beauty Studio</title>
+  <meta name="theme-color" content="#171513">
+  <meta name="description" content="Luisa Zapata Beauty Studio. Agenda tu cita y encuentra nuestras redes sociales y servicios.">
+  <title>Luisa Zapata | Encuéntranos</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--ink:#11100f;--ivory:#f5eee6;--muted:#cfc0b1;--gold:#c7a783;--line:rgba(215,189,159,.38)}
+    :root{color-scheme:dark;--ivory:#fff7ef;--gold:#f0bd91;--muted:#f4d9c3;--rose:#d99a7b;--champagne:#f5d5b5}
     *{box-sizing:border-box}
-    html{min-height:100%;background:var(--ink);scroll-behavior:smooth}
-    body{margin:0;min-height:100svh;background:var(--ink);color:var(--ivory);font-family:'Jost',sans-serif;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
-    .fondo{position:fixed;inset:0;z-index:0;overflow:hidden;background:#151311}
-    .fondo video{width:100%;height:100%;object-fit:cover;object-position:center;opacity:.22;filter:grayscale(.25) saturate(.65)}
-    .fondo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,11,10,.97),rgba(12,11,10,.84) 52%,rgba(12,11,10,.62)),linear-gradient(0deg,rgba(12,11,10,.8),transparent 60%)}
-    .pagina{position:relative;z-index:1;min-height:100svh;max-width:1500px;margin:auto;padding:clamp(24px,4vw,58px) clamp(18px,6vw,92px) 22px;display:flex;flex-direction:column}
-    .topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:20px}
-    .marca{display:inline-flex;flex-direction:column;gap:3px}
-    .nombre{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,34px);letter-spacing:.19em;line-height:1}
-    .studio{font-size:9px;letter-spacing:.48em;color:var(--gold)}
-    .top-note{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#c8b9aa}
-    .layout{flex:1;display:grid;grid-template-columns:minmax(0,1.04fr) minmax(320px,.96fr);align-items:center;gap:clamp(35px,7vw,105px);padding:clamp(30px,6vh,76px) 0}
-    .contenido{max-width:600px}
-    .eyebrow{display:flex;align-items:center;gap:13px;color:var(--gold);font-size:9px;letter-spacing:.32em;text-transform:uppercase;margin:0 0 20px}
-    .eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
-    h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(54px,7vw,96px);line-height:.88;letter-spacing:-.025em;margin:0 0 22px}
-    h1 em{font-weight:400;color:#d7bd9f}
-    .intro{max-width:460px;color:#d2c7bc;font-size:13px;line-height:1.9;font-weight:300;margin:0 0 30px}
-    .enlaces{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:590px}
-    .enlace{min-height:66px;display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(215,189,159,.32);background:rgba(255,255,255,.035);transition:background .3s,border-color .3s,transform .3s;backdrop-filter:blur(8px)}
-    .enlace:hover{background:rgba(199,167,131,.13);border-color:var(--gold);transform:translateY(-2px)}
-    .enlace.principal{grid-column:1/-1;background:linear-gradient(100deg,rgba(199,167,131,.23),rgba(255,255,255,.045));border-color:rgba(215,189,159,.7)}
-    .icono{width:34px;height:34px;flex:0 0 34px;border:1px solid rgba(215,189,159,.45);border-radius:50%;display:grid;place-items:center;color:#d7bd9f}
-    .icono svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-    .texto{display:flex;flex-direction:column;gap:2px;min-width:0}
-    .texto strong{font-size:11px;font-weight:500;letter-spacing:.035em}
-    .texto small{font-size:9px;color:#bfb2a5;font-weight:300;line-height:1.4}
-    .flecha{margin-left:auto;color:var(--gold);font-size:18px}
-    .visual{position:relative;min-height:550px;display:flex;align-items:center;justify-content:center}
-    .marco-foto{position:relative;width:min(100%,440px);height:min(65vh,650px);min-height:480px;border:1px solid rgba(215,189,159,.58);padding:12px}
-    .marco-foto:before,.marco-foto:after{content:"";position:absolute;z-index:2;pointer-events:none}
-    .marco-foto:before{inset:22px;border:1px solid rgba(255,255,255,.25)}
-    .marco-foto:after{width:90px;height:90px;right:-24px;bottom:-24px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold)}
-    .marco-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%;filter:saturate(.82) contrast(1.02)}
-    .sello{position:absolute;left:-35px;bottom:55px;z-index:3;padding:16px 19px;background:#d7bd9f;color:#171513;max-width:210px;box-shadow:0 14px 35px #0005}
-    .sello strong{display:block;font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;line-height:1.05}
-    .sello small{display:block;margin-top:7px;font-size:8px;letter-spacing:.2em;text-transform:uppercase}
-    .vertical{position:absolute;right:-33px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:center;color:#c8b9aa;font-size:8px;letter-spacing:.32em;white-space:nowrap}
-    .pie{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-top:17px;border-top:1px solid rgba(215,189,159,.24);color:#b8aa9b;font-size:9px;letter-spacing:.18em}
-    .pie strong{color:#d7bd9f;font-weight:400}
-    a:focus-visible{outline:2px solid #e4cfb6;outline-offset:4px}
-    @media(max-width:900px){.pagina{padding:24px 28px 18px}.layout{grid-template-columns:1fr .82fr;gap:28px}.visual{min-height:460px}.marco-foto{height:520px;min-height:420px}.sello{left:-18px}.vertical{right:-26px}.enlaces{grid-template-columns:1fr}.enlace.principal{grid-column:auto}}
-    @media(max-width:650px){
-      .pagina{padding:24px 18px 18px;min-height:100svh}
-      .topbar{padding-bottom:15px}.top-note{display:none}
-      .layout{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding:28px 0 25px}
-      .contenido{order:2}.visual{order:1;min-height:0;height:clamp(220px,36vh,300px);justify-content:flex-end;padding-right:8px}
-      .marco-foto{width:66%;height:100%;min-height:0;padding:7px}
-      .marco-foto:before{inset:14px}.marco-foto:after{width:55px;height:55px;right:-12px;bottom:-12px}
-      .marco-foto img{object-position:center 23%}
-      .sello{left:0;bottom:17px;padding:10px 13px;max-width:165px}
-      .sello strong{font-size:19px}.sello small{font-size:7px}
-      .vertical{right:auto;left:0;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center}
-      .eyebrow{font-size:8px;margin-bottom:13px}
-      h1{font-size:clamp(49px,14vw,68px);margin-bottom:13px}
-      .intro{font-size:12px;line-height:1.7;margin-bottom:20px}
-      .enlaces{grid-template-columns:1fr;gap:8px}
-      .enlace{min-height:56px;padding:9px 12px}
-      .enlace.principal{grid-column:auto}
-      .texto strong{font-size:11px}
-      .pie{flex-direction:column;align-items:flex-start;gap:7px;font-size:8px;padding-top:14px}
+    html{min-height:100%;background:#171513}
+    body{margin:0;min-height:100svh;font-family:'Jost',sans-serif;color:var(--ivory);background:#171513;overflow-x:hidden}
+    .fondo{position:fixed;inset:0;z-index:0;overflow:hidden;background:#211b18}
+    .fondo video{width:100%;height:100%;object-fit:cover;object-position:center}
+    .fondo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,14,12,.10),rgba(17,14,12,.16) 48%,rgba(17,14,12,.32)),linear-gradient(90deg,rgba(17,14,12,.03),transparent 50%,rgba(17,14,12,.03))}
+    .pagina{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:clamp(34px,6vh,62px) 22px 24px}
+    .marca{text-align:center;margin-bottom:clamp(24px,4vh,40px);animation:entrada .9s cubic-bezier(.2,.7,.2,1) both}
+    .marca .nombre{font-size:clamp(25px,5vw,36px);font-weight:400;letter-spacing:.23em;padding-left:.23em;line-height:1.2}
+    .marca .studio{margin-top:9px;font-size:10px;letter-spacing:.48em;padding-left:.48em;color:#f4c49f}
+    .marca .linea{width:42px;height:1px;background:var(--gold);margin:20px auto 0;opacity:.85}
+    main{width:min(100%,430px);text-align:center;margin-top:auto;margin-bottom:auto;padding:clamp(22px,4vh,38px) 0}
+    .eyebrow{font-size:10px;letter-spacing:.32em;color:#f0c9a7;margin:0 0 9px;text-transform:uppercase;animation:sube .8s .12s both}
+    h1{font-family:'Cormorant Garamond',serif;font-size:clamp(35px,7vw,48px);font-weight:400;line-height:1.04;margin:0 0 12px;text-shadow:0 2px 18px #0005;animation:sube .9s .2s both}
+    .intro{font-size:13px;line-height:1.7;color:#f0e8e0;font-weight:300;margin:0 auto 35px;max-width:330px;animation:sube .9s .3s both}
+    .enlaces{display:grid;gap:11px}
+    .enlace{position:relative;isolation:isolate;overflow:hidden;min-height:59px;display:flex;align-items:center;gap:14px;padding:10px 19px;border:1px solid rgba(247,210,181,.62);border-radius:9px;background:linear-gradient(110deg,rgba(45,31,25,.38),rgba(32,25,22,.26));box-shadow:0 7px 22px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,244,232,.14);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(10px);color:#fff8f1;text-decoration:none;transition:background .35s ease,border-color .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;text-align:left;animation:botonEntrada .75s cubic-bezier(.2,.7,.2,1) both}
+    .enlace:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,rgba(255,231,210,.12),transparent 42%,rgba(255,231,210,.035));opacity:.7;transition:opacity .35s ease}
+    .enlace:nth-child(1){animation-delay:.38s}.enlace:nth-child(2){animation-delay:.49s}.enlace:nth-child(3){animation-delay:.60s}.enlace:nth-child(4){animation-delay:.71s}.enlace:nth-child(5){animation-delay:.82s}
+    .enlace>*{position:relative;z-index:1}
+    .enlace:hover{background:linear-gradient(110deg,rgba(190,126,91,.30),rgba(125,82,65,.24));border-color:rgba(255,225,201,.95);transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,244,232,.22)}
+    .enlace:hover:before{opacity:1}
+    .enlace:active{transform:translateY(-1px) scale(.99)}
+    .icono{width:35px;height:35px;flex:0 0 35px;display:grid;place-items:center;color:#f4bd91;border:1px solid rgba(244,196,159,.28);border-radius:50%;background:rgba(244,196,159,.08);transition:transform .35s ease,background .35s ease,border-color .35s ease}
+    .icono svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s ease}
+    .enlace:hover .icono{transform:scale(1.07);background:rgba(244,196,159,.16);border-color:rgba(255,218,185,.65)}
+    .enlace:hover .icono svg{transform:scale(1.04)}
+    .texto{flex:1;display:flex;flex-direction:column;gap:1px}
+    .texto strong{font-size:13px;font-weight:500;letter-spacing:.04em}
+    .texto small{font-size:10px;color:#f2d7c1;font-weight:300;letter-spacing:.04em}
+    .flecha{font-size:20px;color:#f4bd91;font-weight:300;transition:transform .35s ease,color .35s ease}
+    .enlace:hover .flecha{transform:translateX(4px);color:#ffe0c2}
+    .principal{background:linear-gradient(105deg,rgba(190,126,91,.48),rgba(125,82,65,.36));border-color:rgba(255,218,185,.92);box-shadow:0 9px 27px rgba(28,15,10,.25),inset 0 1px 0 rgba(255,239,222,.30)}
+    .principal:after{content:"";position:absolute;top:-80%;left:-45%;width:35%;height:260%;background:linear-gradient(90deg,transparent,rgba(255,239,222,.16),transparent);transform:rotate(22deg);transition:left .7s ease;z-index:0}
+    .principal:hover:after{left:120%}
+    .principal .icono,.principal .flecha{color:#ffd0a6}
+    .enlace:focus-visible{outline:2px solid var(--champagne);outline-offset:3px}
+    .texto strong{text-shadow:0 1px 8px rgba(0,0,0,.25)}
+    .separador{font-size:9px;letter-spacing:.28em;color:#f0c9a7;margin:21px 0 12px}
+    .pie{margin-top:0;padding-top:22px;text-align:center;color:rgba(246,235,225,.7);font-size:9px;letter-spacing:.2em}
+    .pie span{display:block;color:#edc29e;font-size:10px;letter-spacing:.28em;margin-bottom:7px}
+    @keyframes entrada{from{opacity:0;transform:translateY(15px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+    @keyframes sube{from{opacity:0;transform:translateY(10px);filter:blur(2px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+    @keyframes botonEntrada{from{opacity:0;transform:translateY(13px) scale(.985);filter:blur(2px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+    @media(min-width:700px){.pagina{padding:24px 22px 18px}.marca{margin-bottom:0}.marca .linea{margin-top:14px}main{width:410px;padding:16px 0}.intro{margin-bottom:22px}.enlaces{gap:8px}.enlace{min-height:54px}.pie{padding-top:10px}.pie span{margin-bottom:4px}}
+    @media(max-height:700px){.pagina{padding-top:22px}.marca{margin-bottom:0}.marca .linea{margin-top:12px}main{padding:18px 0}.intro{margin-bottom:25px}.enlaces{gap:8px}.enlace{min-height:51px}.pie{padding-top:12px}}
+    /* Diseño compacto para el navegador interno de Instagram y pantallas móviles */
+    @media(max-width:600px){
+      .pagina{padding:clamp(24px,5vh,42px) 16px 18px}
+      .marca{margin-bottom:0}
+      .marca .nombre{font-size:25px;letter-spacing:.2em}
+      .marca .studio{margin-top:5px;font-size:9px}
+      .marca .linea{margin-top:10px;width:34px}
+      main{width:min(100%,390px)}
+      .eyebrow{font-size:9px;margin-bottom:4px;letter-spacing:.27em}
+      h1{font-size:36px;line-height:1;margin-bottom:6px}
+      main{padding:clamp(26px,5vh,42px) 0}
+      .intro{font-size:12px;line-height:1.6;margin:0 auto 31px;max-width:310px}
+      .enlaces{gap:11px}
+      .enlace{min-height:52px;gap:11px;padding:8px 13px;border-radius:8px}
+      .icono{width:30px;height:30px;flex-basis:30px}
+      .icono svg{width:18px;height:18px}
+      .texto strong{font-size:12px}
+      .texto small{font-size:9px}
+      .flecha{font-size:16px}
+      .separador{font-size:8px;margin:17px 0 10px;letter-spacing:.23em}
+      .pie{padding-top:12px;font-size:8px}
+      .pie span{font-size:9px;margin-bottom:4px}
     }
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+    @media(hover:none){.enlace:hover{transform:none}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important;filter:none!important}}
   </style>
 </head>
 <body>
-  <div class="fondo" aria-hidden="true"><video autoplay muted loop playsinline preload="auto"><source src="fondo-luisa.mp4" type="video/mp4"></video></div>
+  <div class="fondo" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="auto">
+      <source src="fondo-luisa.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="pagina">
-    <header class="topbar">
-      <a class="marca" href="../index.html" aria-label="Luisa Zapata Beauty Studio, inicio"><span class="nombre">LUISA ZAPATA</span><span class="studio">BEAUTY STUDIO</span></a>
-      <span class="top-note">Medellín · Colombia</span>
+    <header class="marca" aria-label="Luisa Zapata Beauty Studio">
+      <div class="nombre">LUISA ZAPATA</div>
+      <div class="studio">BEAUTY STUDIO</div>
+      <div class="linea"></div>
     </header>
-    <main class="layout">
-      <section class="contenido">
-        <p class="eyebrow">Belleza · cuidado · bienestar</p>
-        <h1>Tu belleza,<br><em>tu esencia.</em></h1>
-        <p class="intro">Un espacio creado para realzar lo mejor de ti. Descubre nuestros tratamientos, elige lo que deseas y déjanos acompañarte en tu próximo momento de cuidado.</p>
-        <nav class="enlaces" aria-label="Enlaces de Luisa Zapata Beauty Studio">
-          <a class="enlace principal" href="../index.html"><span class="icono"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5M5.5 9v11h13V9M9 20v-7h6v7"/></svg></span><span class="texto"><strong>Conoce nuestro Beauty Studio</strong><small>Explora tratamientos y servicios</small></span><span class="flecha">↗</span></a>
-          <a class="enlace" href="https://wa.me/573046366517" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.3-4.2A8 8 0 1 1 20 11.5Z"/><path d="M8.5 8.2c.2-.4.4-.5.7-.5h.4l.8 1.7-.6.7c.5 1 1.2 1.7 2.2 2.2l.7-.6 1.7.8v.5c-.1.6-.7 1.1-1.3 1.2-2.4.2-5.7-3.1-5.5-5.4Z"/></svg></span><span class="texto"><strong>Agenda y consulta por WhatsApp</strong><small>Estamos aquí para ayudarte</small></span><span class="flecha">↗</span></a>
-          <a class="enlace" href="https://www.instagram.com/luisa_zapatabeauty/" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.6 6.5h.01"/></svg></span><span class="texto"><strong>Instagram</strong><small>Inspírate con nuestro trabajo</small></span><span class="flecha">↗</span></a>
-          <a class="enlace" href="https://www.facebook.com/share/1GXCngRY56/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3H14V8.2c0-.9.3-1.5 1.6-1.5h2V4.1c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.6 1.7-4.6 4.8V10H7.5v3h2.7v8"/></svg></span><span class="texto"><strong>Facebook</strong><small>Novedades y comunidad</small></span><span class="flecha">↗</span></a>
-          <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+113A+%2376C60+Medell%C3%ADn+Antioquia" target="_blank" rel="noopener noreferrer"><span class="icono"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="texto"><strong>Cómo llegar</strong><small>Visítanos en Medellín</small></span><span class="flecha">↗</span></a>
-        </nav>
-      </section>
-      <aside class="visual" aria-label="Luisa Zapata Beauty Studio">
-        <div class="marco-foto"><img src="../img/portada_luisa.png" alt="Retrato de Luisa Zapata Beauty Studio" fetchpriority="high"></div>
-        <div class="sello"><strong>Un momento<br>para ti.</strong><small>Beauty · Skin · Care</small></div>
-        <span class="vertical">BELLEZA CON INTENCIÓN</span>
-      </aside>
+    <main>
+      <p class="eyebrow">Belleza · cuidado · bienestar</p>
+      <h1>Tu belleza, tu esencia.</h1>
+      <p class="intro">Un espacio para realzar lo mejor de ti. Conecta con nosotros y encuentra tu próximo momento de cuidado.</p>
+      <nav class="enlaces" aria-label="Enlaces de Luisa Zapata Beauty Studio">
+      <a class="enlace principal" href="../index.html">
+        <span class="icono"><svg viewBox="0 0 24 24"><path d="M4 19.5V8l8-4 8 4v11.5"/><path d="M9 19.5v-7h6v7M3 19.5h18"/></svg></span>
+        <span class="texto"><strong>Conoce nuestro Beauty Studio</strong><small>Explora tratamientos y servicios</small></span><span class="flecha">›</span>
+      </a>
+        <a class="enlace" href="https://wa.me/573046366517" target="_blank" rel="noopener noreferrer">
+          <span class="icono"><svg viewBox="0 0 24 24"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"/><path d="M8.3 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .3.1.4.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3-.1.5.5.9 1.2 1.6 2.1 2.1.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4 0 .3-.2 1.1-.7 1.5-.4.4-1 .6-1.6.5-1-.1-2.3-.7-3.5-1.8-1.3-1.1-2.1-2.5-2.3-3.4-.2-.8.1-1.5.6-2.2Z"/></svg></span>
+          <span class="texto"><strong>Envía tu selección por WhatsApp</strong><small>Cuéntanos qué servicios te interesan</small></span><span class="flecha">›</span>
+        </a>
+        <a class="enlace" href="https://www.instagram.com/luisa_zapatabeauty/" target="_blank" rel="noopener noreferrer">
+          <span class="icono"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.6 6.5h.01"/></svg></span>
+          <span class="texto"><strong>Instagram</strong><small>Inspírate con nuestro trabajo</small></span><span class="flecha">›</span>
+        </a>
+        <a class="enlace" href="https://www.facebook.com/share/1GXCngRY56/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+          <span class="icono"><svg viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3H14V8.2c0-.9.3-1.5 1.6-1.5h2V4.1c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.6 1.7-4.6 4.8V10H7.5v3h2.7v8"/></svg></span>
+          <span class="texto"><strong>Facebook</strong><small>Síguenos y conoce más</small></span><span class="flecha">›</span>
+        </a>
+        <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+113A+%2376C60+Medell%C3%ADn+Antioquia" target="_blank" rel="noopener noreferrer">
+          <span class="icono"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span class="texto"><strong>Cómo llegar</strong><small>Encuentra nuestro estudio en Medellín</small></span><span class="flecha">›</span>
+        </a>
+      </nav>
     </main>
-    <footer class="pie"><span><strong>LUISA ZAPATA · BEAUTY STUDIO</strong></span><span>MEDELLÍN, COLOMBIA</span><span>© 2026</span></footer>
+    <footer class="pie"><span>LUISA ZAPATA · BEAUTY STUDIO</span>MEDELLÍN, COLOMBIA</footer>
   </div>
 </body>
 </html>
