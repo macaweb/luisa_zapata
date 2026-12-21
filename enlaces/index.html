@@ -42,6 +42,38 @@
     @keyframes entrada{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
     @media(min-width:700px){.pagina{padding-top:6vh}.marca{margin-bottom:4vh}main{width:410px}.intro{margin-bottom:30px}.enlace{min-height:60px}}
     @media(max-height:700px){.pagina{padding-top:25px}.marca{margin-bottom:22px}.marca .linea{margin-top:12px}.intro{margin-bottom:17px}.enlaces{gap:8px}.enlace{min-height:51px}.pie{padding-top:18px}}
+    /* Diseño compacto para el navegador interno de Instagram y pantallas móviles */
+    @media(max-width:600px){
+      .pagina{padding:17px 16px 14px}
+      .marca{margin-bottom:15px}
+      .marca .nombre{font-size:25px;letter-spacing:.2em}
+      .marca .studio{margin-top:5px;font-size:9px}
+      .marca .linea{margin-top:10px;width:34px}
+      main{width:min(100%,390px)}
+      .eyebrow{font-size:9px;margin-bottom:4px;letter-spacing:.27em}
+      h1{font-size:36px;line-height:1;margin-bottom:6px}
+      .intro{font-size:11px;line-height:1.45;margin:0 auto 14px;max-width:310px}
+      .enlaces{gap:7px}
+      .enlace{min-height:46px;gap:10px;padding:6px 12px;border-radius:5px}
+      .icono{width:27px;height:27px;flex-basis:27px}
+      .icono svg{width:19px;height:19px}
+      .texto strong{font-size:12px}
+      .texto small{font-size:9px}
+      .flecha{font-size:16px}
+      .separador{font-size:8px;margin:13px 0 8px;letter-spacing:.23em}
+      .pie{padding-top:14px;font-size:8px}
+      .pie span{font-size:9px;margin-bottom:4px}
+    }
+    @media(max-width:600px) and (max-height:650px){
+      .pagina{padding-top:11px;padding-bottom:9px}
+      .marca{margin-bottom:10px}
+      .marca .linea{margin-top:7px}
+      .intro{margin-bottom:10px}
+      .enlaces{gap:5px}
+      .enlace{min-height:42px;padding-top:5px;padding-bottom:5px}
+      .separador{margin:9px 0 6px}
+      .pie{padding-top:9px}
+    }
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
   </style>
 </head>
