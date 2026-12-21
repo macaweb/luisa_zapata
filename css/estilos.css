@@ -6901,3 +6901,69 @@ body {
     height: 10px !important;
     vertical-align: middle;
 }
+
+/* LUISA ZAPATA · IDENTIDAD EDITORIAL NEGRO, MARFIL Y CHAMPAGNE */
+:root{--negro:#11100f;--negro-suave:#1b1917;--marfil:#f5f0e9;--beige:#e9ded2;--gris:#756c63;--linea:#ded2c6;--champagne:#c7a783;--champagne-claro:#e4cfb6}
+body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
+.encabezado{position:sticky!important;top:0;z-index:50;min-height:82px;padding:13px clamp(20px,5.5vw,90px);color:#f6eee5;background:rgba(17,16,15,.97)!important;border-bottom:1px solid rgba(199,167,131,.32)!important;box-shadow:0 8px 28px rgba(0,0,0,.12);backdrop-filter:blur(16px)}
+.encabezado .logo,.encabezado .menu a{color:#f6eee5}
+.encabezado .logo-nombre{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;letter-spacing:4px}
+.encabezado .logo small{color:#c7a783;letter-spacing:4.5px}
+.menu a{font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.menu a::after{background:#c7a783}.menu a:hover,.menu a.nav-activo{color:#d9bd9e}
+.boton-encabezado{color:#171513!important;background:#d7bd9f!important;border:1px solid #d7bd9f!important;border-radius:2px;padding:13px 23px;font-size:9px;letter-spacing:1.6px}
+.boton-encabezado:hover{color:#f6eee5!important;background:transparent!important}
+.portada{min-height:min(790px,calc(100svh - 82px))!important;padding:clamp(90px,12vh,150px) clamp(24px,8vw,130px) 75px!important;background:#171513!important}
+.portada::before{background:linear-gradient(90deg,rgba(12,11,10,.94) 0%,rgba(12,11,10,.83) 34%,rgba(12,11,10,.24) 70%,rgba(12,11,10,.06) 100%)!important}
+.portada::after{border-color:rgba(220,190,158,.25);box-shadow:0 0 0 28px rgba(220,190,158,.035),0 0 0 58px rgba(220,190,158,.025)}
+.imagen-portada img{object-position:72% center!important;filter:contrast(1.035) saturate(.82)}
+.contenido-portada{max-width:580px;padding:35px 0}
+.portada .subtitulo,.encabezado-seccion>.subtitulo{color:#c8a987!important;letter-spacing:3.5px;font-weight:500}
+.portada h1{color:#f7f0e8;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(56px,6.2vw,88px);font-weight:400;line-height:.98;letter-spacing:-1.5px;margin:22px 0}
+.portada .descripcion{color:#e0d5c9;max-width:440px;font-size:14px;line-height:2}
+.aviso-agendar-portada{display:flex;align-items:center;gap:15px;max-width:410px;margin-top:28px;padding:17px 19px;color:#f5eee6;border:1px solid rgba(213,185,153,.48);background:linear-gradient(115deg,rgba(22,20,18,.84),rgba(22,20,18,.45));box-shadow:0 12px 35px rgba(0,0,0,.2);backdrop-filter:blur(10px)}
+.aviso-agendar-icono{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border:1px solid rgba(215,189,159,.55);border-radius:50%;color:#d7bd9f}
+.aviso-agendar-icono svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.4}
+.aviso-agendar-contenido{display:flex;flex-direction:column;gap:3px}
+.aviso-agendar-etiqueta{color:#c7a783;font-size:8px;letter-spacing:2px}
+.aviso-agendar-contenido strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;font-weight:500}
+.aviso-agendar-contenido>span:last-child{color:#d9cfc4;font-size:10px;line-height:1.5}
+.detalle-portada{color:#d7bd9f}.detalle-portada span{background:#c7a783}.detalle-portada p{color:#e4d8ca;font-size:15px}
+.seccion{padding:clamp(72px,8vw,112px) clamp(18px,6vw,90px)}
+.seccion-servicios{background:#f5f0e9}.seccion-facial{background:#eae1d8!important}.seccion-labios{background:#171513!important;color:#f5eee6}.seccion-labios .encabezado-seccion h2,.seccion-labios .frase-seccion{color:#f5eee6}.seccion-labios .frase-seccion{opacity:.76}.seccion-cursos{background:#f8f5f0!important}
+.intro-explora{margin:0 auto 76px!important;padding:0 0 38px;max-width:760px;text-align:center;border-bottom:1px solid rgba(155,126,99,.28)}
+.intro-explora .subtitulo{color:#9b7d60;letter-spacing:3px}.intro-explora h2{margin-top:12px;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,4.8vw,58px);font-weight:400}
+.encabezado-seccion{margin-bottom:45px}.encabezado-seccion h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(42px,4.6vw,60px);color:#191715}.frase-seccion{color:#75695e;font-family:'Cormorant Garamond',Georgia,serif;font-size:19px}
+.rejilla-servicios{gap:22px}
+.tarjeta-servicio{background:#fbf9f6;border:1px solid rgba(134,108,84,.22);border-radius:3px;box-shadow:0 14px 34px rgba(42,32,24,.07);transition:transform .35s ease,box-shadow .35s ease}
+.tarjeta-servicio:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(42,32,24,.12)}
+.tarjeta-simple{border-radius:3px}.tarjeta-simple .contenido-servicio{min-height:270px;padding:27px 29px}
+.tarjeta-servicio h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(28px,2.5vw,35px);color:#211d19}
+.numero-servicio{color:#a18b75;font-size:9px;letter-spacing:1.7px}.numero-servicio span{color:#8e755e;font-size:8px;letter-spacing:1.6px}
+.frase-servicio{color:#4d443b;font-size:12px}.lista-beneficios li,.incluye li,.curso-bloque li{color:#6d6258}.lista-beneficios li::before{color:#b18e6d}
+.precio-servicio strong{color:#f4eadd!important;background:#171513!important;border:1px solid #171513;border-radius:2px!important;padding:10px 18px;font-size:12px;letter-spacing:.7px}
+.precio-servicio span{color:#897a6c;text-transform:uppercase;font-size:9px;letter-spacing:1.4px}
+.foto-servicio{background-color:#d9cfc5}.rejilla-facial .tarjeta-servicio{border-radius:3px}.rejilla-facial .contenido-servicio{background:#fbf9f6}
+.incluye{border-top:1px solid #e4d9ce}.incluye h4{color:#92775d;letter-spacing:1.7px}.nota-servicio{border-radius:2px;background:#eee6dd;color:#65584d}
+.seccion-contacto{margin:0;padding:clamp(55px,7vw,90px) clamp(24px,9vw,140px);border-radius:0;background:linear-gradient(115deg,#11100f,#28221d 75%,#171513);border-top:1px solid rgba(199,167,131,.3);border-bottom:1px solid rgba(199,167,131,.3);box-shadow:none}
+.seccion-contacto h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(42px,5vw,64px)}.seccion-contacto .contacto-intro>p:last-child{color:#d3c6b8}.seccion-contacto .subtitulo{color:#c7a783}.detalle-contacto{color:#c7a783}
+.boton-claro{color:#171513!important;background:#d7bd9f!important;border-color:#d7bd9f!important;border-radius:2px}.boton-claro:hover{color:#f7f0e8!important;background:transparent!important}
+.curso-bloque{border:1px solid #e1d5c9;border-radius:3px;background:#fffdfa;box-shadow:0 9px 24px rgba(35,26,20,.04)}.curso-bloque h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px}
+.curso-datos p{border:1px solid #d9c8b7;border-radius:2px;background:#eee5dc}.curso-datos strong{color:#211b16}
+.pie-pagina{background:#11100f!important;border-top:1px solid rgba(199,167,131,.3)!important}.pie-pagina .logo-footer .logo-nombre{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;letter-spacing:4px!important}.pie-pagina .frase-footer{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px!important}
+@media(max-width:900px){.encabezado{min-height:72px}.portada{min-height:700px!important;padding:130px 6% 60px!important}.portada::before{background:linear-gradient(90deg,rgba(12,11,10,.86),rgba(12,11,10,.54) 55%,rgba(12,11,10,.16))!important}}
+@media(max-width:600px){
+ .encabezado{position:sticky!important;min-height:0;padding:11px 0 0;background:#11100f!important}
+ .encabezado .logo-nombre{font-size:21px}.encabezado .logo small{color:#c7a783}
+ .menu{border-top:1px solid rgba(199,167,131,.2)}.menu a{color:#eee5da;padding:12px 13px;font-size:10px}
+ .portada{min-height:760px!important;padding:0 7% 42px!important;align-items:flex-end}
+ .portada::before{background:linear-gradient(0deg,rgba(13,12,11,.98) 0%,rgba(13,12,11,.90) 33%,rgba(13,12,11,.32) 70%,rgba(13,12,11,.08) 100%)!important}
+ .imagen-portada img{object-position:62% top!important}.contenido-portada{padding:0 0 8px;text-align:left}
+ .portada h1{font-size:clamp(45px,12vw,59px);line-height:.98;margin:14px 0}.portada .descripcion{color:#e1d6ca;font-size:12px}
+ .aviso-agendar-portada{margin-top:20px;padding:13px 14px;gap:11px}.aviso-agendar-contenido strong{font-size:20px}
+ .intro-explora{margin-bottom:50px!important;padding-bottom:27px}.seccion{padding:62px 5%}
+ .encabezado-seccion h2{font-size:42px}.frase-seccion{font-size:16px}
+ .tarjeta-servicio:hover{transform:none}.tarjeta-simple .contenido-servicio{min-height:250px;padding:23px 21px}
+ .seccion-contacto{margin:0;padding:52px 7%}.seccion-contacto h2{font-size:43px}.pie-pagina{padding:42px 18px 20px!important}
+}
+@media(prefers-reduced-motion:reduce){.tarjeta-servicio,.imagen-portada img{transition:none!important}}
