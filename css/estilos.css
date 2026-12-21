@@ -7578,41 +7578,32 @@ body, .seccion-servicios, .seccion-cursos { background:#fff !important; color:#1
 .detalle-portada span { background:var(--acento-cafe) !important; }
 
 
-/* RESTAURAR ENCABEZADO ORIGINAL · DEGRADADO NEGRO SOBRE LA PORTADA */
+/* ENCABEZADO · RECUPERAR EL DEGRADADO ORIGINAL ANTERIOR A LOS ÚLTIMOS AJUSTES */
 .encabezado {
-  background:linear-gradient(180deg,rgba(12,12,12,.94) 0%,rgba(12,12,12,.72) 68%,rgba(12,12,12,.38) 100%) !important;
-  border-bottom:1px solid rgba(255,255,255,.16) !important;
-  box-shadow:0 5px 22px rgba(0,0,0,.10) !important;
-  backdrop-filter:blur(8px) !important;
+  background:rgba(17,16,15,.97) !important;
+  color:#f6eee5 !important;
+  border-bottom:1px solid rgba(199,167,131,.32) !important;
+  box-shadow:0 8px 28px rgba(0,0,0,.12) !important;
+  backdrop-filter:blur(16px) !important;
 }
 .encabezado .logo,
 .encabezado .logo-nombre,
 .encabezado .logo small,
-.encabezado > .menu a {
-  color:#fff !important;
-}
-.encabezado > .menu a::after {
-  background:#b49a84 !important;
-}
+.encabezado > .menu a { color:#f6eee5 !important; }
+.encabezado > .menu a::after { background:#c7a783 !important; }
 .encabezado > .menu a:hover,
-.encabezado > .menu a.nav-activo {
-  color:#d1b9a4 !important;
-}
+.encabezado > .menu a.nav-activo { color:#d7bd9f !important; }
 .encabezado .boton-encabezado {
-  background:#111 !important;
-  color:#fff !important;
-  border:1px solid rgba(255,255,255,.72) !important;
-}
-.encabezado .boton-encabezado:hover,
-.encabezado .boton-encabezado:focus-visible {
-  background:#fff !important;
-  color:#111 !important;
-  border-color:#fff !important;
+  background:#11100f !important;
+  color:#f6eee5 !important;
+  border:1px solid rgba(199,167,131,.55) !important;
 }
 @media (max-width:600px) {
   .encabezado {
-    background:linear-gradient(180deg,rgba(12,12,12,.94) 0%,rgba(12,12,12,.76) 72%,rgba(12,12,12,.48) 100%) !important;
-    border-bottom:1px solid rgba(255,255,255,.16) !important;
+    background:linear-gradient(180deg,rgba(12,11,10,.58),rgba(12,11,10,.12)) !important;
+    border:0 !important;
+    box-shadow:none !important;
+    backdrop-filter:none !important;
   }
   .encabezado > .menu { border-top-color:rgba(255,255,255,.18) !important; }
   .encabezado > .menu a { color:#fff !important; }
