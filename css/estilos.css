@@ -6789,3 +6789,11 @@ body {
         background-position: 35% 37% !important;
     }
 }
+
+
+/* EFECTO PREMIUM · SUBIR LA IMAGEN 2% ADICIONAL SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-2 {
+        background-position: center 27% !important;
+    }
+}
