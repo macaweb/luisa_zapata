@@ -6820,3 +6820,79 @@ body {
 .pie-pagina::before {
     background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent) !important;
 }
+
+
+/* CHULOS DE TODA LA PÁGINA · TRAZOS GEOMÉTRICOS RECTOS */
+.incluye li::before,
+.curso-bloque li::before {
+    content: "" !important;
+    width: 5px;
+    height: 9px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    border-radius: 0 !important;
+    transform: rotate(45deg);
+    transform-origin: center;
+    top: .35em;
+    left: 2px;
+    box-sizing: border-box;
+}
+.chulo-recto {
+    display: inline-block !important;
+    width: 7px !important;
+    height: 11px !important;
+    border: 0 !important;
+    border-right: 2px solid currentColor !important;
+    border-bottom: 2px solid currentColor !important;
+    border-radius: 0 !important;
+    color: currentColor;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    transform: rotate(45deg);
+    transform-origin: center;
+    box-sizing: border-box;
+}
+.modalidad-check.chulo-recto {
+    flex: 0 0 19px !important;
+    width: 19px !important;
+    height: 19px !important;
+    border: 1px solid #d8c9bd !important;
+    border-radius: 50% !important;
+    position: relative;
+    transform: none !important;
+}
+.modalidad-check.chulo-recto::after {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    border-radius: 0;
+    transform: rotate(45deg);
+    top: 4px;
+    left: 6px;
+}
+.marca-anadido.chulo-recto {
+    width: 18px !important;
+    height: 18px !important;
+    border-radius: 50% !important;
+    position: relative;
+    transform: none !important;
+}
+.marca-anadido.chulo-recto::after,
+.icono-confirmacion.chulo-recto::after {
+    content: "";
+    display: block;
+    width: 5px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    border-radius: 0;
+    transform: rotate(45deg);
+}
+.icono-confirmacion.chulo-recto {
+    width: 15px !important;
+    height: 15px !important;
+    transform: none !important;
+}
