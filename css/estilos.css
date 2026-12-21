@@ -6376,9 +6376,9 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
-/* EFECTO PESTAÑINA · AJUSTE 1% ADICIONAL HACIA LA IZQUIERDA SOLO EN MÓVIL */
+/* EFECTO PESTAÑINA · AJUSTE 1% ADICIONAL HACIA LA IZQUIERDA SOLO EN MÓVIL · ÚLTIMO */
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-1 {
-        background-position:    51% 42% !important;
+        background-position:     52% 42% !important;
     }
 }
