@@ -7576,3 +7576,44 @@ body, .seccion-servicios, .seccion-cursos { background:#fff !important; color:#1
 .pie-pagina .logo-footer, .pie-pagina .logo-footer .logo-nombre { color:#fff !important; }
 .pie-pagina .footer-redes .footer-contacto { border-color:rgba(180,154,132,.55) !important; background:#202020 !important; }
 .detalle-portada span { background:var(--acento-cafe) !important; }
+
+
+/* RESTAURAR ENCABEZADO ORIGINAL · DEGRADADO NEGRO SOBRE LA PORTADA */
+.encabezado {
+  background:linear-gradient(180deg,rgba(12,12,12,.94) 0%,rgba(12,12,12,.72) 68%,rgba(12,12,12,.38) 100%) !important;
+  border-bottom:1px solid rgba(255,255,255,.16) !important;
+  box-shadow:0 5px 22px rgba(0,0,0,.10) !important;
+  backdrop-filter:blur(8px) !important;
+}
+.encabezado .logo,
+.encabezado .logo-nombre,
+.encabezado .logo small,
+.encabezado > .menu a {
+  color:#fff !important;
+}
+.encabezado > .menu a::after {
+  background:#b49a84 !important;
+}
+.encabezado > .menu a:hover,
+.encabezado > .menu a.nav-activo {
+  color:#d1b9a4 !important;
+}
+.encabezado .boton-encabezado {
+  background:#111 !important;
+  color:#fff !important;
+  border:1px solid rgba(255,255,255,.72) !important;
+}
+.encabezado .boton-encabezado:hover,
+.encabezado .boton-encabezado:focus-visible {
+  background:#fff !important;
+  color:#111 !important;
+  border-color:#fff !important;
+}
+@media (max-width:600px) {
+  .encabezado {
+    background:linear-gradient(180deg,rgba(12,12,12,.94) 0%,rgba(12,12,12,.76) 72%,rgba(12,12,12,.48) 100%) !important;
+    border-bottom:1px solid rgba(255,255,255,.16) !important;
+  }
+  .encabezado > .menu { border-top-color:rgba(255,255,255,.18) !important; }
+  .encabezado > .menu a { color:#fff !important; }
+}
