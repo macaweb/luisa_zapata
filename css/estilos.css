@@ -6391,10 +6391,10 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
-/* VOLUMEN · BAJAR EL ENCUADRE 10% Y CONSERVAR 5% A LA DERECHA SOLO EN MÓVIL */
+/* VOLUMEN · BAJAR EL ENCUADRE 30% Y CONSERVAR 5% A LA DERECHA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-3 {
         background-size: 168% auto !important;
-        background-position: 45% 65% !important;
+        background-position: 45% 35% !important;
     }
 }
