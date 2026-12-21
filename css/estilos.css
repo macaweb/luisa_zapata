@@ -6781,3 +6781,11 @@ body {
         background-position: center 43% !important;
     }
 }
+
+
+/* VOLUMEN · SUBIR LA IMAGEN 10% SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-3 {
+        background-position: 35% 37% !important;
+    }
+}
