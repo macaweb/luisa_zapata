@@ -7286,3 +7286,10 @@ body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
     color: #fff !important;
     border-color: #fff !important;
 }
+
+
+/* PORTADA · ZOOM SUAVE DEL 8% */
+.imagen-portada img {
+    transform: scale(1.08);
+    transform-origin: center center;
+}
