@@ -6822,77 +6822,82 @@ body {
 }
 
 
-/* CHULOS DE TODA LA PÁGINA · TRAZOS GEOMÉTRICOS RECTOS */
+/* CHULOS · ESTILO LIMPIO, FINO Y GEOMÉTRICO */
 .incluye li::before,
 .curso-bloque li::before {
     content: "" !important;
-    width: 5px;
-    height: 9px;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
+    position: absolute;
+    left: 0;
+    top: .58em;
+    width: 10px;
+    height: 7px;
+    border: 0 !important;
     border-radius: 0 !important;
-    transform: rotate(45deg);
-    transform-origin: center;
-    top: .35em;
-    left: 2px;
+    background: currentColor;
+    clip-path: polygon(0 43%, 14% 29%, 39% 62%, 86% 0, 100% 14%, 41% 100%);
+    transform: none !important;
     box-sizing: border-box;
 }
 .chulo-recto {
     display: inline-block !important;
-    width: 7px !important;
-    height: 11px !important;
+    width: 10px !important;
+    height: 8px !important;
+    padding: 0 !important;
     border: 0 !important;
-    border-right: 2px solid currentColor !important;
-    border-bottom: 2px solid currentColor !important;
     border-radius: 0 !important;
+    background: currentColor;
+    clip-path: polygon(0 43%, 14% 29%, 39% 62%, 86% 0, 100% 14%, 41% 100%);
     color: currentColor;
     font-size: 0 !important;
     line-height: 0 !important;
-    transform: rotate(45deg);
-    transform-origin: center;
+    transform: none !important;
     box-sizing: border-box;
 }
 .modalidad-check.chulo-recto {
+    display: grid !important;
+    place-items: center;
     flex: 0 0 19px !important;
     width: 19px !important;
     height: 19px !important;
     border: 1px solid #d8c9bd !important;
     border-radius: 50% !important;
-    position: relative;
-    transform: none !important;
+    background: transparent;
+    color: transparent;
+}
+.opcion-modalidad>input:checked+.modalidad-contenido .modalidad-check.chulo-recto {
+    border-color: #987c68 !important;
+    background: #987c68;
+    color: #fff;
 }
 .modalidad-check.chulo-recto::after {
     content: "";
-    position: absolute;
-    width: 5px;
-    height: 8px;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
-    border-radius: 0;
-    transform: rotate(45deg);
-    top: 4px;
-    left: 6px;
+    display: block;
+    width: 9px;
+    height: 7px;
+    background: currentColor;
+    clip-path: polygon(0 43%, 14% 29%, 39% 62%, 86% 0, 100% 14%, 41% 100%);
 }
 .marca-anadido.chulo-recto {
+    display: inline-grid !important;
+    place-items: center;
     width: 18px !important;
     height: 18px !important;
     border-radius: 50% !important;
     position: relative;
+    background: #65765b;
+    color: #fff;
     transform: none !important;
 }
-.marca-anadido.chulo-recto::after,
-.icono-confirmacion.chulo-recto::after {
+.marca-anadido.chulo-recto::after {
     content: "";
     display: block;
-    width: 5px;
-    height: 8px;
-    border-right: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
-    border-radius: 0;
-    transform: rotate(45deg);
+    width: 9px;
+    height: 7px;
+    background: currentColor;
+    clip-path: polygon(0 43%, 14% 29%, 39% 62%, 86% 0, 100% 14%, 41% 100%);
 }
 .icono-confirmacion.chulo-recto {
-    width: 15px !important;
-    height: 15px !important;
-    transform: none !important;
+    width: 12px !important;
+    height: 10px !important;
+    vertical-align: middle;
 }
