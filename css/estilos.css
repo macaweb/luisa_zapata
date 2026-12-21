@@ -7230,3 +7230,35 @@ body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
   .encabezado > .menu { padding-left:2px !important; padding-right:2px !important; }
   .encabezado > .menu a { font-size:8px !important; padding-left:1px !important; padding-right:1px !important; }
 }
+
+
+/* PRECIOS Y SERVICIOS AÑADIDOS · CONTRASTE CONSTANTE */
+.precio-servicio strong,
+.tarjeta-servicio:hover .precio-servicio strong,
+.tarjeta-servicio:focus-within .precio-servicio strong {
+    background: #171513 !important;
+    color: #fff !important;
+    border-color: #171513 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    filter: none !important;
+}
+.boton-anadir-servicio.anadido,
+.agenda-detalle-lista .boton-anadir-servicio.anadido {
+    background: #171513 !important;
+    border-color: #171513 !important;
+    color: #fff !important;
+}
+.boton-anadir-servicio.anadido:hover,
+.boton-anadir-servicio.anadido:focus-visible,
+.agenda-detalle-lista .boton-anadir-servicio.anadido:hover,
+.agenda-detalle-lista .boton-anadir-servicio.anadido:focus-visible {
+    background: #171513 !important;
+    border-color: #171513 !important;
+    color: #fff !important;
+}
+.boton-anadir-servicio.anadido .marca-anadido,
+.agenda-detalle-lista .boton-anadir-servicio.anadido .marca-anadido {
+    background: transparent !important;
+    color: #fff !important;
+}
