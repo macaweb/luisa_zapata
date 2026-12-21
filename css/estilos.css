@@ -6376,9 +6376,9 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
-/* EFECTO PESTAÑINA · CORREGIR DIRECCIÓN: 2% A LA IZQUIERDA SOLO EN MÓVIL */
+/* EFECTO PESTAÑINA · DESPLAZAMIENTO HORIZONTAL REAL 2% A LA IZQUIERDA · MÓVIL */
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-1 {
-        background-position: 52% 45% !important;
+        background-position: 56% 45% !important;
     }
 }
