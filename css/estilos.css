@@ -6810,3 +6810,13 @@ body {
     transform: none !important;
     transition: background-color .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease !important;
 }
+
+
+/* PIE DE PÁGINA · NEGRO SÓLIDO A JUEGO CON AGENDAR CITA */
+.pie-pagina {
+    background: #171513 !important;
+    border-top: 1px solid rgba(255,255,255,.10) !important;
+}
+.pie-pagina::before {
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent) !important;
+}
