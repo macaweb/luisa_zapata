@@ -7500,3 +7500,79 @@ body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
     }
     .pie-pagina .footer-legal { padding-top: 15px !important; }
 }
+
+
+/* IDENTIDAD VISUAL · BLANCO Y NEGRO PRINCIPALES, CAFÉ SOLO COMO ACENTO */
+:root {
+  --negro:#111111;
+  --negro-suave:#242424;
+  --blanco:#ffffff;
+  --marfil:#f7f7f6;
+  --beige:#e8e2dc;
+  --gris:#686868;
+  --linea:#e7e7e7;
+  --acento-cafe:#9a806b;
+}
+/* Fondos limpios y neutros; los detalles cálidos son secundarios */
+body, .seccion-servicios, .seccion-cursos { background:#fff !important; color:#111 !important; }
+.seccion-accesorios, .seccion-facial { background:#f6f6f5 !important; }
+.encabezado { background:rgba(255,255,255,.94) !important; border-color:#e8e8e8 !important; }
+.logo, .logo-nombre, .menu a, .encabezado .boton-encabezado { color:#111 !important; }
+.subtitulo, .categoria-accesorio, .numero-servicio { color:var(--acento-cafe) !important; }
+.encabezado-seccion h2, .portada h1, .tarjeta-servicio h3, .contenido-accesorio h3 { color:#111 !important; }
+.frase-seccion, .descripcion, .descripcion-servicio, .contenido-accesorio > p:not(.categoria-accesorio) { color:#666 !important; }
+.tarjeta-servicio, .tarjeta-accesorio, .curso-bloque {
+  background:#fff !important;
+  border-color:#e5e5e5 !important;
+  box-shadow:0 5px 20px rgba(0,0,0,.045) !important;
+}
+.foto-servicio, .marco-accesorio { background-color:#f1efed !important; }
+.foto-servicio span, .marco-accesorio span { color:#786655 !important; background:rgba(255,255,255,.9) !important; }
+/* Botones: nunca café. En reposo claros; al interactuar, negro con texto blanco. */
+.boton, .boton-encabezado, .boton-anadir-servicio,
+.precio-accesorio, .precio-servicio strong {
+  background:#fff !important;
+  color:#111 !important;
+  border:1px solid #111 !important;
+  box-shadow:none !important;
+}
+.boton:hover, .boton:focus-visible, .boton:active,
+.boton-encabezado:hover, .boton-encabezado:focus-visible, .boton-encabezado:active,
+.boton-anadir-servicio:hover, .boton-anadir-servicio:focus-visible, .boton-anadir-servicio:active,
+.precio-accesorio:hover {
+  background:#111 !important;
+  color:#fff !important;
+  border-color:#111 !important;
+}
+.boton-anadir-servicio *, .boton-anadir-servicio:hover *, .boton-anadir-servicio:active * {
+  color:inherit !important;
+  -webkit-text-fill-color:currentColor !important;
+}
+.boton-anadir-servicio.anadido,
+.boton-anadir-servicio.anadido:hover,
+.boton-anadir-servicio.anadido:focus-visible {
+  background:#111 !important; color:#fff !important; border-color:#111 !important;
+}
+.boton-anadir-servicio.anadido *, .boton-anadir-servicio.anadido:hover * {
+  color:#fff !important; -webkit-text-fill-color:#fff !important;
+}
+.precio-servicio strong { background:#111 !important; color:#fff !important; border-color:#111 !important; }
+.boton-claro { background:#fff !important; color:#111 !important; border-color:#fff !important; }
+.boton-claro:hover, .boton-claro:active { background:#111 !important; color:#fff !important; border-color:#fff !important; }
+/* Estados seleccionados: contraste negro/blanco; el café queda en bordes decorativos */
+.opcion-modalidad>input:checked+.modalidad-contenido {
+  border-color:#111 !important; background:#f2f2f2 !important; box-shadow:0 0 0 1px rgba(0,0,0,.08) !important;
+}
+.opcion-modalidad>input:checked+.modalidad-contenido .modalidad-check {
+  border-color:#111 !important; background:#111 !important; color:#fff !important;
+}
+.seccion-labios { background:#f6f6f5 !important; color:#111 !important; }
+.seccion-labios .encabezado-seccion h2,
+.seccion-labios .frase-seccion,
+.seccion-labios .tarjeta-servicio h3 { color:#111 !important; }
+.seccion-labios .encabezado-seccion>.subtitulo { color:var(--acento-cafe) !important; }
+.seccion-contacto, .pie-pagina { background:#111 !important; color:#fff !important; }
+.pie-pagina .frase-footer, .pie-pagina .logo-footer small { color:#b49a84 !important; }
+.pie-pagina .logo-footer, .pie-pagina .logo-footer .logo-nombre { color:#fff !important; }
+.pie-pagina .footer-redes .footer-contacto { border-color:rgba(180,154,132,.55) !important; background:#202020 !important; }
+.detalle-portada span { background:var(--acento-cafe) !important; }
