@@ -6757,3 +6757,11 @@ body {
         object-fit: contain !important;
     }
 }
+
+
+/* EFECTO PREMIUM · SUBIR LA IMAGEN 5% SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-2 {
+        background-position: center 25% !important;
+    }
+}
