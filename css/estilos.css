@@ -6391,10 +6391,10 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
-/* VOLUMEN · AUMENTAR ZOOM 5% Y MOVER A LA DERECHA 5% SOLO EN MÓVIL */
+/* VOLUMEN · MOVER 5% MÁS A LA DERECHA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-3 {
         background-size: 148% auto !important;
-        background-position: 40% 27% !important;
+        background-position: 35% 27% !important;
     }
 }
