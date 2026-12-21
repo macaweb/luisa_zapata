@@ -6390,3 +6390,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: center 40% !important;
     }
 }
+
+/* VOLUMEN · ZOOM DEL 15% ENFOCADO EN OJO Y CEJA SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-3 {
+        background-size: 115% auto !important;
+        background-position: center 44% !important;
+    }
+}
