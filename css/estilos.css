@@ -6101,7 +6101,7 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
 
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-5 {
-        background-size: 135% auto !important;
+        background-size: 155% auto !important;
         background-position: center 50% !important;
     }
 }
