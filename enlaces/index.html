@@ -82,7 +82,46 @@
     }
     @media(hover:none){.enlace:hover{transform:none}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important;filter:none!important}}
-  </style>
+
+    /* IDENTIDAD VISUAL · BLANCO Y NEGRO, CAFÉ EN DETALLES */
+    :root{color-scheme:dark;--ivory:#fff;--gold:#a58b76;--muted:#e8e2dc;--rose:#a58b76;--champagne:#b49a84}
+    .marca .studio,.eyebrow,.separador,.pie span{color:#c0a995}
+    .marca .linea{background:#b49a84}
+    h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+    .intro{color:#f2f2f2}
+    /* Botones claros en reposo; interacción/selección en negro */
+    .enlace,.principal{
+      color:#111 !important;
+      background:rgba(255,255,255,.94) !important;
+      border:1px solid rgba(255,255,255,.96) !important;
+      box-shadow:0 7px 22px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.9) !important;
+      backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)
+    }
+    .enlace:before,.principal:after{display:none !important}
+    .enlace:hover,.enlace:focus-visible,.enlace:active,
+    .principal:hover,.principal:focus-visible,.principal:active{
+      color:#fff !important;background:#111 !important;border-color:#111 !important;
+      box-shadow:0 10px 26px rgba(0,0,0,.35) !important;transform:translateY(-2px)
+    }
+    .texto strong{color:inherit !important;text-shadow:none !important}
+    .texto small{color:#626262 !important}
+    .enlace:hover .texto small,.enlace:focus-visible .texto small,.enlace:active .texto small,
+    .principal:hover .texto small,.principal:focus-visible .texto small,.principal:active .texto small{color:#e8e8e8 !important}
+    .icono{color:#947b67;border-color:rgba(148,123,103,.35);background:rgba(148,123,103,.08)}
+    .flecha{color:#947b67}
+    .enlace:hover .icono,.enlace:focus-visible .icono,.enlace:active .icono,
+    .principal:hover .icono,.principal:focus-visible .icono,.principal:active .icono{
+      color:#fff;border-color:rgba(255,255,255,.42);background:rgba(255,255,255,.08)
+    }
+    .enlace:hover .flecha,.enlace:focus-visible .flecha,.enlace:active .flecha,
+    .principal:hover .flecha,.principal:focus-visible .flecha,.principal:active .flecha{color:#fff}
+    .principal .icono,.principal .flecha{color:#947b67}
+    .pie{color:rgba(255,255,255,.78)}
+    @media(hover:none){
+      .enlace:hover,.principal:hover{transform:none;color:#111 !important;background:rgba(255,255,255,.94) !important}
+      .enlace:active,.principal:active{background:#111 !important;color:#fff !important}
+    }
+\n  </style>
 </head>
 <body>
   <div class="fondo" aria-hidden="true">
