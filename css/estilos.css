@@ -6326,6 +6326,13 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
+/* EFECTO PESTAÑINA · REDUCIR 20% EL ALTO SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-1 {
+        aspect-ratio: 5 / 3 !important;
+    }
+}
+
 /* LAMINADO DE CEJAS · MOVER EL ENCUADRE 10 PUNTOS A LA DERECHA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .tarjeta-laminado .foto-laminado-cejas img {
