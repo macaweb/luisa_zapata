@@ -6351,3 +6351,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         object-position: 60% 44% !important;
     }
 }
+
+/* TECNOLÓGICAS · ZOOM DEL 15% EN OJO Y CEJA SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-4 {
+        background-size: 115% auto !important;
+        background-position: center 42% !important;
+    }
+}
