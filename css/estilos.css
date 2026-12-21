@@ -6398,3 +6398,161 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         background-position: 35% 27% !important;
     }
 }
+
+
+/* INSPIRACIÓN EDITORIAL · REFINAMIENTO VISUAL LUISA ZAPATA
+   Referencia boutique: más aire, jerarquía editorial y detalles delicados.
+   Se conservan contenidos, fotografías, encuadres y estructura existentes. */
+:root {
+    --marfil: #f8f5f1;
+    --beige: #e9dfd6;
+    --gris: #77716b;
+    --linea: #e9e1da;
+}
+body {
+    font-family: 'Jost', Arial, Helvetica, sans-serif;
+    letter-spacing: .01em;
+}
+.encabezado {
+    min-height: 82px;
+    padding-inline: clamp(20px, 5.5%, 88px);
+    background: rgba(255,255,255,.94);
+    box-shadow: 0 5px 24px rgba(43, 32, 25, .035);
+}
+.logo-nombre { letter-spacing: 2.8px; }
+.logo small { letter-spacing: 4.4px; }
+.menu a {
+    font-size: 12px;
+    letter-spacing: .55px;
+    transition: color .25s ease;
+}
+.menu a:hover { color: #9b806e; }
+.boton-encabezado {
+    padding: 13px 21px;
+    letter-spacing: 1.1px;
+    transition: transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease;
+}
+.boton-encabezado:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(23, 23, 23, .10);
+}
+.portada {
+    position: relative;
+    isolation: isolate;
+    background: radial-gradient(ellipse at 12% 18%, rgba(232,218,205,.46), transparent 42%), linear-gradient(115deg, #faf8f5 0%, #f4eee8 100%);
+}
+.portada::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: min(36vw, 470px);
+    aspect-ratio: 1;
+    right: -9%;
+    bottom: -34%;
+    border: 1px solid rgba(163,136,116,.15);
+    border-radius: 50%;
+    box-shadow: 0 0 0 28px rgba(255,255,255,.12), 0 0 0 58px rgba(255,255,255,.09);
+    pointer-events: none;
+}
+.contenido-portada { max-width: 540px; }
+.portada .subtitulo,
+.encabezado-seccion > .subtitulo {
+    color: #947965;
+    letter-spacing: 3px;
+}
+.portada h1 { letter-spacing: -.8px; line-height: 1.08; }
+.portada .descripcion { max-width: 440px; font-size: 14px; line-height: 1.95; }
+.imagen-portada img {
+    transition: filter .45s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.imagen-portada:hover img { transform: scale(1.012); filter: saturate(1.035); }
+.seccion {
+    padding-top: clamp(66px, 7vw, 100px);
+    padding-bottom: clamp(66px, 7vw, 100px);
+}
+.encabezado-seccion { margin-bottom: 42px; }
+.encabezado-seccion h2 { letter-spacing: -.55px; }
+.frase-seccion { margin-top: 9px; font-size: 16px; }
+.rejilla-servicios { gap: 25px; }
+.tarjeta-servicio,
+.tarjeta-accesorio {
+    border-color: rgba(151,124,103,.19);
+    border-radius: 21px;
+    box-shadow: 0 9px 30px rgba(54,40,29,.055);
+    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+.tarjeta-servicio:hover,
+.tarjeta-accesorio:hover {
+    transform: translateY(-4px);
+    border-color: rgba(151,124,103,.34);
+    box-shadow: 0 17px 38px rgba(54,40,29,.095);
+}
+.tarjeta-servicio .foto-servicio { transition: filter .45s ease; }
+.tarjeta-servicio:hover .foto-servicio { filter: saturate(1.045) brightness(1.015); }
+.contenido-servicio {
+    padding-top: clamp(24px, 2.5vw, 36px);
+    padding-bottom: clamp(24px, 2.5vw, 36px);
+}
+.numero-servicio { letter-spacing: 1.35px; }
+.numero-servicio span { letter-spacing: 1.7px; }
+.tarjeta-servicio h3 { letter-spacing: -.25px; }
+.precio-servicio strong {
+    background: #292522;
+    letter-spacing: .35px;
+    transition: background .25s ease, transform .25s ease;
+}
+.tarjeta-servicio:hover .precio-servicio strong {
+    background: #8f7562;
+    transform: translateY(-1px);
+}
+.seccion-contacto {
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 90% 10%, rgba(170,140,117,.23), transparent 38%), linear-gradient(120deg, #211e1b, #302923);
+    box-shadow: 0 14px 38px rgba(38,29,23,.12);
+}
+.seccion-contacto .subtitulo { color: #d7c3b2; }
+.boton-claro {
+    border-radius: 30px;
+    letter-spacing: 1px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.boton-claro:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(0,0,0,.18);
+}
+@keyframes luisaEntradaSuave {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.portada .contenido-portada { animation: luisaEntradaSuave .8s both; }
+.portada .imagen-portada { animation: luisaEntradaSuave .95s .12s both; }
+@media (max-width: 900px) {
+    .encabezado { min-height: 72px; padding-inline: 18px; }
+    .portada {
+        background: radial-gradient(ellipse at 5% 12%, rgba(232,218,205,.42), transparent 48%), linear-gradient(145deg, #faf8f5 0%, #f4eee8 100%);
+    }
+    .portada::after { width: 68vw; right: -25%; bottom: -12%; }
+    .encabezado-seccion { margin-bottom: 30px; }
+    .tarjeta-servicio:hover,
+    .tarjeta-accesorio:hover { transform: none; }
+}
+@media (max-width: 600px) {
+    .portada h1 { letter-spacing: -.45px; }
+    .portada .descripcion { font-size: 13px; }
+    .seccion { padding-top: 58px; padding-bottom: 58px; }
+    .frase-seccion { font-size: 14px; }
+    .tarjeta-servicio,
+    .tarjeta-accesorio {
+        border-radius: 17px;
+        box-shadow: 0 7px 22px rgba(54,40,29,.055);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
