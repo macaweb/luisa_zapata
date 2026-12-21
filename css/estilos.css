@@ -6967,3 +6967,167 @@ body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
  .seccion-contacto{margin:0;padding:52px 7%}.seccion-contacto h2{font-size:43px}.pie-pagina{padding:42px 18px 20px!important}
 }
 @media(prefers-reduced-motion:reduce){.tarjeta-servicio,.imagen-portada img{transition:none!important}}
+
+
+/* CORRECCIÓN DE PORTADA MÓVIL · FOTO A PANTALLA COMPLETA CON NAVEGACIÓN ENCIMA */
+@media (max-width:600px) {
+  html { scroll-padding-top: 0 !important; }
+  body { background:#f5f0e9 !important; }
+  .encabezado {
+    position:absolute !important;
+    top:0 !important; left:0 !important; right:0 !important;
+    width:100% !important;
+    min-height:0 !important;
+    padding:18px 17px 0 !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    justify-content:flex-start !important;
+    gap:13px !important;
+    background:linear-gradient(180deg,rgba(12,11,10,.58),rgba(12,11,10,.12)) !important;
+    border:0 !important;
+    box-shadow:none !important;
+    backdrop-filter:none !important;
+    z-index:30 !important;
+  }
+  .encabezado > .logo {
+    align-self:center !important;
+    padding:0 !important;
+    color:#fff8f0 !important;
+    text-shadow:0 2px 12px rgba(0,0,0,.38);
+  }
+  .encabezado .logo-nombre { color:#fff8f0 !important; font-size:21px !important; letter-spacing:4px !important; }
+  .encabezado .logo small { color:#e4cfb6 !important; letter-spacing:4px !important; }
+  .encabezado .menu-movil { display:none !important; }
+  .encabezado > .menu {
+    display:flex !important;
+    width:calc(100% + 34px) !important;
+    margin-left:-17px !important;
+    padding:0 12px 10px !important;
+    justify-content:flex-start !important;
+    align-items:center !important;
+    gap:0 !important;
+    overflow-x:auto !important;
+    white-space:nowrap !important;
+    scrollbar-width:none !important;
+    border-top:1px solid rgba(255,255,255,.25) !important;
+    border-bottom:1px solid rgba(255,255,255,.13) !important;
+    background:rgba(15,14,13,.13) !important;
+    -webkit-overflow-scrolling:touch;
+  }
+  .encabezado > .menu::-webkit-scrollbar { display:none !important; }
+  .encabezado > .menu a {
+    flex:0 0 auto !important;
+    padding:13px 12px 8px !important;
+    color:#fffaf4 !important;
+    font-size:10px !important;
+    font-weight:500 !important;
+    letter-spacing:.45px !important;
+    text-shadow:0 1px 8px rgba(0,0,0,.55);
+  }
+  .encabezado > .menu a::after { background:#e4cfb6 !important; bottom:2px !important; }
+  .boton-encabezado { display:none !important; }
+
+  .portada {
+    position:relative !important;
+    display:flex !important;
+    flex-direction:column !important;
+    justify-content:flex-end !important;
+    align-items:stretch !important;
+    width:100% !important;
+    height:100svh !important;
+    min-height:690px !important;
+    max-height:900px !important;
+    padding:0 7% 42px !important;
+    margin:0 !important;
+    overflow:hidden !important;
+    isolation:isolate !important;
+    background:#181513 !important;
+  }
+  .portada::before {
+    content:"" !important;
+    position:absolute !important;
+    inset:0 !important;
+    z-index:1 !important;
+    background:linear-gradient(0deg,rgba(10,9,8,.86) 0%,rgba(10,9,8,.48) 34%,rgba(10,9,8,.04) 72%) !important;
+    pointer-events:none !important;
+  }
+  .portada::after { z-index:2 !important; }
+  .imagen-portada {
+    position:absolute !important;
+    inset:0 !important;
+    z-index:0 !important;
+    display:block !important;
+    width:100% !important;
+    height:100% !important;
+    max-width:none !important;
+    max-height:none !important;
+    margin:0 !important;
+    padding:0 !important;
+    overflow:hidden !important;
+  }
+  .imagen-portada img {
+    display:block !important;
+    width:100% !important;
+    height:100% !important;
+    max-height:none !important;
+    object-fit:cover !important;
+    object-position:center 24% !important;
+    filter:none !important;
+  }
+  .contenido-portada {
+    position:relative !important;
+    z-index:3 !important;
+    width:100% !important;
+    max-width:540px !important;
+    margin:0 auto !important;
+    padding:0 !important;
+    text-align:left !important;
+    color:#fff8f0 !important;
+  }
+  .portada .subtitulo {
+    color:#e4cfb6 !important;
+    font-size:8px !important;
+    letter-spacing:2.2px !important;
+    margin:0 0 10px !important;
+  }
+  .portada h1 {
+    color:#fff8f0 !important;
+    font-family:'Cormorant Garamond',Georgia,serif !important;
+    font-size:clamp(43px,12vw,59px) !important;
+    font-weight:400 !important;
+    line-height:.98 !important;
+    letter-spacing:-.5px !important;
+    margin:0 0 12px !important;
+    text-shadow:0 2px 18px rgba(0,0,0,.28);
+  }
+  .portada .descripcion {
+    max-width:360px !important;
+    margin:0 !important;
+    color:rgba(255,248,240,.91) !important;
+    font-size:12px !important;
+    line-height:1.7 !important;
+  }
+  .acciones-portada { margin-top:18px !important; }
+  .aviso-agendar-portada {
+    max-width:360px !important;
+    margin:0 !important;
+    padding:12px 14px !important;
+    gap:11px !important;
+    border:1px solid rgba(228,207,182,.68) !important;
+    background:rgba(18,16,14,.53) !important;
+    box-shadow:0 10px 30px rgba(0,0,0,.18) !important;
+    backdrop-filter:blur(8px) !important;
+  }
+  .aviso-agendar-icono { color:#e4cfb6 !important; border-color:rgba(228,207,182,.65) !important; }
+  .aviso-agendar-etiqueta { color:#e4cfb6 !important; }
+  .aviso-agendar-contenido strong { color:#fff8f0 !important; font-size:20px !important; }
+  .aviso-agendar-contenido>span:last-child { color:#eee3d8 !important; font-size:9px !important; }
+}
+@media (max-width:380px) {
+  .encabezado { padding-left:11px !important; padding-right:11px !important; }
+  .encabezado > .menu { width:calc(100% + 22px) !important; margin-left:-11px !important; }
+  .encabezado > .menu a { padding-left:10px !important; padding-right:10px !important; font-size:9px !important; }
+  .portada { min-height:660px !important; padding-bottom:30px !important; }
+  .portada h1 { font-size:43px !important; }
+}
