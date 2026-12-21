@@ -6367,3 +6367,11 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
         min-height: 0 !important;
     }
 }
+
+
+/* PRUEBA · EFECTO PESTAÑINA CON ZOOM DEL 50% SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-1 {
+        background-size: 150% auto !important;
+    }
+}
