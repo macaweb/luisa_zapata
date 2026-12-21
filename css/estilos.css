@@ -7636,3 +7636,12 @@ body, .seccion-servicios, .seccion-cursos { background:#fff !important; color:#1
   opacity:1 !important;
   visibility:visible !important;
 }
+
+
+/* TITULAR DE PORTADA · TEXTO CLARO SOBRE LA FOTOGRAFÍA */
+.portada .contenido-portada h1 {
+  color:#fff8f0 !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  text-shadow:0 2px 18px rgba(0,0,0,.48) !important;
+}
