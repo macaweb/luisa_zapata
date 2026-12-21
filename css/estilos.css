@@ -7262,3 +7262,27 @@ body{background:#f5f0e9;color:#171513;font-family:'Jost',Arial,sans-serif}
     background: transparent !important;
     color: #fff !important;
 }
+
+
+/* ESTADO AÑADIDO · FORZAR TEXTO BLANCO EN TODOS LOS ELEMENTOS INTERNOS */
+.boton-anadir-servicio.anadido,
+.boton-anadir-servicio.anadido *,
+.boton-anadir-servicio.anadido:hover,
+.boton-anadir-servicio.anadido:hover *,
+.boton-anadir-servicio.anadido:focus,
+.boton-anadir-servicio.anadido:focus *,
+.agenda-detalle-lista .boton-anadir-servicio.anadido,
+.agenda-detalle-lista .boton-anadir-servicio.anadido *,
+.agenda-detalle-lista .boton-anadir-servicio.anadido:hover,
+.agenda-detalle-lista .boton-anadir-servicio.anadido:hover * {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    opacity: 1 !important;
+}
+.boton-anadir-servicio.anadido .marca-anadido::before,
+.boton-anadir-servicio.anadido .marca-anadido::after,
+.agenda-detalle-lista .boton-anadir-servicio.anadido .marca-anadido::before,
+.agenda-detalle-lista .boton-anadir-servicio.anadido .marca-anadido::after {
+    color: #fff !important;
+    border-color: #fff !important;
+}
