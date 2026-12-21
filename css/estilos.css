@@ -6093,15 +6093,15 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
 }
 
 
-/* LIFTING DE PESTAÑAS · MOSTRAR LA MIRADA COMPLETA SIN RECORTE LATERAL */
+/* LIFTING DE PESTAÑAS · ZOOM SUAVE DEL 15% EN PESTAÑAS Y CEJAS */
 .rejilla-pestanas .foto-pestanas-5 {
-    background-size: 100% auto !important;
+    background-size: 115% auto !important;
     background-position: center 50% !important;
 }
 
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-5 {
-        background-size: 100% auto !important;
+        background-size: 115% auto !important;
         background-position: center 50% !important;
     }
 }
