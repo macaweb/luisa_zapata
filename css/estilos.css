@@ -6753,7 +6753,8 @@ body {
         background-size: 103.5% auto !important;
     }
     .tarjeta-laminado .foto-laminado-cejas img {
-        transform: scale(.9) !important;
+        transform: scale(1.2) !important;
+        transform-origin: center center !important;
         object-fit: contain !important;
     }
 }
