@@ -6713,3 +6713,13 @@ body {
     }
     .pie-pagina .footer-legal p { line-height: 1.7 !important; }
 }
+
+
+/* LAMINADO DE CEJAS · SUBIR 10% Y REDUCIR ZOOM 10% SOLO EN MÓVIL */
+@media (max-width: 600px) {
+    .tarjeta-laminado .foto-laminado-cejas img {
+        object-position: 60% 54% !important;
+        transform: scale(0.9) !important;
+        transform-origin: center center !important;
+    }
+}
