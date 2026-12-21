@@ -6383,10 +6383,10 @@ body { color: var(--lz-ink); background: var(--lz-ivory); }
     }
 }
 
-/* EFECTO PREMIUM · ZOOM DEL 30% ENFOCADO EN OJO Y CEJA SOLO EN MÓVIL */
+/* EFECTO PREMIUM · ZOOM DEL 25% ENFOCADO EN OJO Y CEJA SOLO EN MÓVIL */
 @media (max-width: 600px) {
     .rejilla-pestanas .foto-pestanas-2 {
-        background-size: 130% auto !important;
+        background-size: 125% auto !important;
         background-position: center 40% !important;
     }
 }
