@@ -6723,3 +6723,37 @@ body {
         transform-origin: center center !important;
     }
 }
+
+
+/* CEJAS Y PESTAÑAS · FOTOS 10% MENOS ALTAS Y ZOOM 10% MÁS ABIERTO (SOLO MÓVIL) */
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-servicio,
+    .rejilla-pestanas .tarjeta-simple .foto-pestanas,
+    .rejilla-pestanas .foto-laminado-cejas {
+        aspect-ratio: 40 / 27 !important;
+        min-height: 0 !important;
+    }
+
+    /* Mantener el encuadre de cada tarjeta, alejando ligeramente la imagen */
+    .rejilla-pestanas .foto-pestanas-1 {
+        background-size: 135% auto !important;
+    }
+    .rejilla-pestanas .foto-pestanas-2 {
+        aspect-ratio: 400 / 243 !important;
+        background-size: 112.5% auto !important;
+    }
+    .rejilla-pestanas .foto-pestanas-3 {
+        aspect-ratio: 50 / 27 !important;
+        background-size: 133% auto !important;
+    }
+    .rejilla-pestanas .foto-pestanas-4 {
+        background-size: 117% auto !important;
+    }
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-size: 103.5% auto !important;
+    }
+    .tarjeta-laminado .foto-laminado-cejas img {
+        transform: scale(.9) !important;
+        object-fit: contain !important;
+    }
+}
