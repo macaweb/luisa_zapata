@@ -6765,3 +6765,19 @@ body {
         background-position: center 25% !important;
     }
 }
+
+
+/* LIFTING DE PESTAÑAS · AUMENTAR ZOOM 10% EN LA MIRADA */
+@media (min-width: 601px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-size: 125% auto !important;
+        background-position: center 60% !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .rejilla-pestanas .foto-pestanas-5 {
+        background-size: 113.5% auto !important;
+        background-position: center 43% !important;
+    }
+}
